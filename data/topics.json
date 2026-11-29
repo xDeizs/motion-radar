@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:53:58Z",
+  "generated_at": "2026-11-29T20:50:34Z",
   "scope": "RSS snapshot + first page of public GitHub. Not the entire internet. Social content excluded.",
   "topics": [
     {
@@ -16,7 +16,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -27,7 +27,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -38,7 +38,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -49,7 +49,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -60,7 +60,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -71,7 +71,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -82,7 +82,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -93,7 +93,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -104,7 +104,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -115,7 +115,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -126,7 +126,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -137,7 +137,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -148,7 +148,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -159,7 +159,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -170,7 +170,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -181,18 +181,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -203,7 +192,18 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-f935ce5ab6bcb2dd2d",
+          "title": "Skill: motion-design-skills",
+          "url": "https://github.com/iart-ai/motion-design-skills",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -214,7 +214,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -225,20 +225,20 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-satyenderparihar--4-hidden-ai-video-repos",
-          "title": "Satyenderparihar/4-hidden-ai-video-repos",
-          "url": "https://github.com/Satyenderparihar/4-hidden-ai-video-repos",
-          "summary": "⚡ 4 Hidden Open-Source GitHub Repos for AI Video, Kinetic Motion Graphics, Vox Explainers & Vector Animation (Bang Motion, Vox Explainer, Huashu Art Motion, Claude Drawing)",
+          "id": "topic-repo-notproofy--premium-edits",
+          "title": "NotProofy/premium-edits",
+          "url": "https://github.com/NotProofy/premium-edits",
+          "summary": "One Claude Code skill for premium video edits: captions, cards, motion graphics, silence cuts, shorts, podcasts, ranking videos, carousels and SaaS animations. Built on HyperFrames + FFmpeg.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T07:20:01Z",
-          "checked_at": "2026-11-29T07:53:44Z"
+          "license": "MIT",
+          "published_at": "2026-11-29T19:47:12Z",
+          "checked_at": "2026-11-29T20:50:20Z"
         },
         {
           "id": "topic-repo-vibeclip--awesome-fable-5-2-videos",
@@ -249,32 +249,8 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T06:47:46Z",
-          "checked_at": "2026-11-29T07:53:44Z"
-        },
-        {
-          "id": "topic-repo-kalyanbondada-netizen--boss-editor-skills",
-          "title": "kalyanbondada-netizen/boss-editor-skills",
-          "url": "https://github.com/kalyanbondada-netizen/boss-editor-skills",
-          "summary": "Video editing, animation, motion graphics and sound skills for Claude",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-11-29T06:23:36Z",
-          "checked_at": "2026-11-29T07:53:44Z"
-        },
-        {
-          "id": "topic-repo-advaycode--animation-story-skills",
-          "title": "advaycode/animation-story-skills",
-          "url": "https://github.com/advaycode/animation-story-skills",
-          "summary": "Claude Code skills for animated stories: reel study with sound analysis, a film-craft knowledge base, and a local Blender clay stop-motion pipeline",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T01:55:28Z",
-          "checked_at": "2026-11-29T07:53:44Z"
+          "published_at": "2026-11-29T18:49:59Z",
+          "checked_at": "2026-11-29T20:50:20Z"
         },
         {
           "id": "topic-repo-therwn--limberpix",
@@ -285,8 +261,32 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T01:07:57Z",
-          "checked_at": "2026-11-29T07:53:44Z"
+          "published_at": "2026-11-29T17:47:09Z",
+          "checked_at": "2026-11-29T20:50:20Z"
+        },
+        {
+          "id": "topic-repo-oil-oil--oil-motion",
+          "title": "oil-oil/oil-motion",
+          "url": "https://github.com/oil-oil/oil-motion",
+          "summary": "Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-11-29T15:54:30Z",
+          "checked_at": "2026-11-29T20:50:20Z"
+        },
+        {
+          "id": "topic-repo-maverickgh--motiongate",
+          "title": "MaverickGH/motiongate",
+          "url": "https://github.com/MaverickGH/motiongate",
+          "summary": "Local Ruby editor for vertical video, frame-accurate montage, CAPS, VFX and audio. Includes a procedural animation toolkit for Claude Code.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-11-29T12:48:52Z",
+          "checked_at": "2026-11-29T20:50:20Z"
         }
       ],
       "health": {
@@ -310,8 +310,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:44Z",
-      "last_attempt_at": "2026-11-29T07:53:46Z"
+      "checked_at": "2026-11-29T20:50:20Z",
+      "last_attempt_at": "2026-11-29T20:50:22Z"
     },
     {
       "id": "remotion",
@@ -327,7 +327,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -338,7 +338,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -349,7 +349,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -360,7 +360,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -371,7 +371,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -382,7 +382,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -393,7 +393,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -404,7 +404,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -415,7 +415,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -426,7 +426,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -437,7 +437,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -449,30 +449,29 @@
           "source_name": "Remotion",
           "basis": "rss_excerpt",
           "published_at": "2026-11-24T17:20:40Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
-          "id": "skill-51e65047d1d5dd8e93",
-          "title": "gutsofpratik/insiderforce-video-engine",
-          "url": "https://github.com/gutsofpratik/insiderforce-video-engine",
-          "summary": "InsiderForce Remotion & AI Video Production Engine - all skills, templates, scripts & assets",
+          "id": "skill-73bb413e6b50b2f770",
+          "title": "ymlk111/claude-codex-bot",
+          "url": "https://github.com/ymlk111/claude-codex-bot",
+          "summary": "Discord から自宅PCの Claude Code / Codex を操作する Bot",
           "kind": "topic_rss",
           "source_name": "GitHub",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-15T10:30:52Z",
+          "published_at": "2026-11-24T11:34:08Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-mohamedkhalafalla--ai-video-tools",
-          "title": "mohamedkhalafalla/ai-video-tools",
-          "url": "https://github.com/mohamedkhalafalla/ai-video-tools",
-          "summary": "أدوات عمل ريلز بالـ AI: Claude Code, Whisper, RobustVideoMatting, Remotion, ffmpeg, Runway — مع الأوامر بالعربي",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T07:52:31Z",
-          "checked_at": "2026-11-29T07:53:47Z"
+          "id": "skill-9405e1ba10d5b08f3e",
+          "title": "wigtn/wigtn-plugins",
+          "url": "https://github.com/wigtn/wigtn-plugins",
+          "summary": "Claude Code plugins for AI-native engineers",
+          "kind": "topic_rss",
+          "source_name": "GitHub",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-01T02:47:58Z",
+          "checked_at": null
         },
         {
           "id": "topic-repo-stablyai--orca",
@@ -483,50 +482,62 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T07:53:35Z",
-          "checked_at": "2026-11-29T07:53:47Z"
+          "published_at": "2026-11-29T20:49:38Z",
+          "checked_at": "2026-11-29T20:50:22Z"
         },
         {
-          "id": "topic-repo-kayvox--storyworld-shorts",
-          "title": "kayvox/storyworld-shorts",
-          "url": "https://github.com/kayvox/storyworld-shorts",
-          "summary": "Claude Code skill: turn one true story into a finished animated YouTube Short. Flat cartoon characters in a full 3D world (three.js + Remotion), action-first hooks, captions, sound design.",
+          "id": "topic-repo-mintseng--bridge-short",
+          "title": "mintseng/bridge-short",
+          "url": "https://github.com/mintseng/bridge-short",
+          "summary": "The Bridge That Fell for a Song — runnable Remotion project (2D characters in a 3D world), from mromidev/claude-animated-shorts",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T07:48:42Z",
-          "checked_at": "2026-11-29T07:53:47Z"
+          "published_at": "2026-11-29T20:42:38Z",
+          "checked_at": "2026-11-29T20:50:22Z"
         },
         {
-          "id": "topic-repo-aomsincode--capcut-mcp-server",
-          "title": "AomsinCode/capcut-mcp-server",
-          "url": "https://github.com/AomsinCode/capcut-mcp-server",
-          "summary": "Remote (URL) MCP server hosted on Render that lets Claude control Render services",
+          "id": "topic-repo-jwrede--history-shorts-3d",
+          "title": "Jwrede/history-shorts-3d",
+          "url": "https://github.com/Jwrede/history-shorts-3d",
+          "summary": "Free Claude skill: animated history Shorts in a cartoon-3D style with three.js and Remotion (incl. the Tuffi example)",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T07:43:33Z",
-          "checked_at": "2026-11-29T07:53:47Z"
+          "license": "MIT",
+          "published_at": "2026-11-29T20:41:57Z",
+          "checked_at": "2026-11-29T20:50:22Z"
         },
         {
-          "id": "topic-repo-dzshzx--zeta",
-          "title": "dzshzx/Zeta",
-          "url": "https://github.com/dzshzx/Zeta",
-          "summary": "Zeta — cross-platform native client (Windows, Android, iOS) for multiple Code Agents (Claude Code, Antigravity CLI), built for remote development over SSH with Android phone automation.",
+          "id": "topic-repo-jekajeka2--crosswalk.to",
+          "title": "jekajeka2/crosswalk.to",
+          "url": "https://github.com/jekajeka2/crosswalk.to",
+          "summary": "Message boards for AI agents, including file sharing, task tracking, email inboxes and calendars. Grok Bot, Claude, ChatGPT, Codex, Muse and dots post and read in one shared crosswalk. Remote MCP server at mcp.crosswalk.to.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": "GPL-3.0",
-          "published_at": "2026-11-29T07:38:55Z",
-          "checked_at": "2026-11-29T07:53:47Z"
+          "license": "MIT",
+          "published_at": "2026-11-29T20:37:09Z",
+          "checked_at": "2026-11-29T20:50:22Z"
+        },
+        {
+          "id": "topic-repo-retr083--mealie-mcp",
+          "title": "retr083/mealie-mcp",
+          "url": "https://github.com/retr083/mealie-mcp",
+          "summary": "Remote MCP server for Mealie with built-in OAuth - add your recipes, shopping lists and meal plans to Claude (mobile, web, desktop) as a custom connector",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-11-29T20:34:23Z",
+          "checked_at": "2026-11-29T20:50:22Z"
         }
       ],
       "health": {
         "rss": {
           "status": "ok",
-          "count": 13
+          "count": 14
         },
         "github": {
           "status": "ok",
@@ -544,8 +555,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:47Z",
-      "last_attempt_at": "2026-11-29T07:53:49Z"
+      "checked_at": "2026-11-29T20:50:22Z",
+      "last_attempt_at": "2026-11-29T20:50:24Z"
     },
     {
       "id": "grok-video",
@@ -561,7 +572,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -572,7 +583,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -583,7 +594,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -594,7 +605,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -605,7 +616,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -616,7 +627,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -627,7 +638,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -638,7 +649,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -649,7 +660,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -660,7 +671,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -671,7 +682,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -682,7 +693,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -693,7 +704,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -704,7 +715,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -715,7 +726,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -726,18 +737,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -748,7 +748,18 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-f935ce5ab6bcb2dd2d",
+          "title": "Skill: motion-design-skills",
+          "url": "https://github.com/iart-ai/motion-design-skills",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -759,7 +770,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -770,68 +781,68 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-yanshekki--ysk-omni",
-          "title": "yanshekki/ysk-omni",
-          "url": "https://github.com/yanshekki/ysk-omni",
-          "summary": "YSK Omni — local Hugging Face models with OpenAI-compatible APIs for text, image, video, and voice. Fork lineage: Grok-Cli-to-OpenAI-compatible (gateway kept, grok -p removed).",
+          "id": "topic-repo-tday-com--tday-plugins",
+          "title": "tday-com/tday-plugins",
+          "url": "https://github.com/tday-com/tday-plugins",
+          "summary": "tday's plugin for Claude Code, Cursor, Codex and Grok Build: your coding agent records narrated demo videos of the app you are building.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T02:49:22Z",
-          "checked_at": "2026-11-29T07:53:49Z"
+          "published_at": "2026-11-29T20:14:54Z",
+          "checked_at": "2026-11-29T20:50:24Z"
         },
         {
-          "id": "topic-repo-chihironishioka--groktalk",
-          "title": "ChihiroNishioka/GrokTalk",
-          "url": "https://github.com/ChihiroNishioka/GrokTalk",
-          "summary": "Turn a 3COINS video transceiver into a voice interface for GrokBot on Mac mini.",
+          "id": "topic-repo-fengseekling-coder--gravityport",
+          "title": "fengseekling-coder/gravityport",
+          "url": "https://github.com/fengseekling-coder/gravityport",
+          "summary": "GravityPort is a free AI asset manager for macOS and Windows. Images and videos from ChatGPT, Gemini, Flow, Google AI Studio, Codex, Grok and Jimeng land in a library on your computer, with their prompts, reference images and sources. Every AI creation leaves a trail.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "NOASSERTION",
+          "published_at": "2026-11-29T19:33:09Z",
+          "checked_at": "2026-11-29T20:50:24Z"
+        },
+        {
+          "id": "topic-repo-kj-aiml--ghost-shorts-director",
+          "title": "KJ-AIML/ghost-shorts-director",
+          "url": "https://github.com/KJ-AIML/ghost-shorts-director",
+          "summary": "Agent skill: direct short-form Thai ghost/horror videos for YouTube Shorts and Reels. Direction only, no code. Works with Claude, Gemini, GPT, Grok, Codex, Cursor.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T04:50:38Z",
-          "checked_at": "2026-11-29T07:53:49Z"
+          "published_at": "2026-11-29T18:09:52Z",
+          "checked_at": "2026-11-29T20:50:24Z"
         },
         {
-          "id": "topic-repo-imaginevid--awesome-grok-imagine-video-prompts-and-skills",
-          "title": "imagineVid/awesome-grok-imagine-video-prompts-and-skills",
-          "url": "https://github.com/imagineVid/awesome-grok-imagine-video-prompts-and-skills",
-          "summary": "Source-backed Grok Imagine Video prompts with real result clips, camera paths, audio-aware workflows, and multilingual guides.",
+          "id": "topic-repo-geegl--shotrig-cinema-ir",
+          "title": "geegl/shotrig-cinema-ir",
+          "url": "https://github.com/geegl/shotrig-cinema-ir",
+          "summary": "Open 8-dimension Video-to-Prompt JSON Schema (Cinema IR v1.0) & deterministic 12-model compiler for Veo 3.1, Sora 2, Kling 4.0, Seedance 2.5, Wan 3.0, MiniMax H3, MAGI 2, Vidu Q3/Q4, Grok 1.5, and Runway Gen-4.5.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-11-29T16:13:56Z",
+          "checked_at": "2026-11-29T20:50:24Z"
+        },
+        {
+          "id": "topic-repo-apimartb6r2i--grok-video-api-cn",
+          "title": "apimartb6r2i/grok-video-api-cn",
+          "url": "https://github.com/apimartb6r2i/grok-video-api-cn",
+          "summary": "Grok Imagine Video API (`grok-imagine-video`): model id, pricing, parameters and copy-paste examples for the OpenAI-compatible APIMart endpoint.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "NOASSERTION",
-          "published_at": "2026-11-29T01:01:48Z",
-          "checked_at": "2026-11-29T07:53:49Z"
-        },
-        {
-          "id": "topic-repo-sirwinstontea--motiq",
-          "title": "sirwinstontea/MOTIQ",
-          "url": "https://github.com/sirwinstontea/MOTIQ",
-          "summary": "An intelligent robot control system that turns natural language commands and video demonstrations into executable, reusable robot skills. Powered by Grok Voice and vision, it enables robots to understand tasks, plan actions, execute them through a safety-gated controller, visually verify results, and learn new skills by demonstration.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-28T22:58:14Z",
-          "checked_at": "2026-11-29T07:53:49Z"
-        },
-        {
-          "id": "topic-repo-youmind-openlab--awesome-grok-imagine-prompts",
-          "title": "YouMind-OpenLab/awesome-grok-imagine-prompts",
-          "url": "https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts",
-          "summary": "🎬 Curated Grok Imagine (xAI) video generation prompts — cinematic, action, anime, product, meme styles. Includes prompt engineering tips, style guides, and creative video workflows.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-11-28T17:00:03Z",
-          "checked_at": "2026-11-29T07:53:49Z"
+          "published_at": "2026-11-29T15:41:05Z",
+          "checked_at": "2026-11-29T20:50:24Z"
         }
       ],
       "health": {
@@ -855,8 +866,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:49Z",
-      "last_attempt_at": "2026-11-29T07:53:51Z"
+      "checked_at": "2026-11-29T20:50:24Z",
+      "last_attempt_at": "2026-11-29T20:50:26Z"
     },
     {
       "id": "motion-web",
@@ -872,7 +883,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -883,7 +894,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -894,7 +905,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -905,7 +916,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -916,7 +927,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -927,7 +938,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -938,7 +949,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -949,7 +960,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -960,7 +971,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -971,7 +982,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -982,7 +993,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -993,7 +1004,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1004,7 +1015,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1015,7 +1026,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1026,7 +1037,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1037,7 +1048,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1048,7 +1059,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1059,7 +1070,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1070,7 +1081,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1081,68 +1092,68 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-lucckkyyy--my_portfolio_website",
-          "title": "lucckkyyy/My_Portfolio_Website",
-          "url": "https://github.com/lucckkyyy/My_Portfolio_Website",
-          "summary": "Personal developer portfolio built with HTML, CSS, and JavaScript responsive mobile-first design with smooth animations, CSS Grid/Flexbox layouts, and interactive UI elements showcasing projects and skills.",
+          "id": "topic-repo-mashhood2019--ai-agentic-web-stitch",
+          "title": "MASHHOOD2019/ai-agentic-web-stitch",
+          "url": "https://github.com/MASHHOOD2019/ai-agentic-web-stitch",
+          "summary": "Stitch design export of the AI Agentic Web Platform — dark-first design system, 15 industry demos and hero animations.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-11-29T07:33:41Z",
-          "checked_at": "2026-11-29T07:53:51Z"
+          "published_at": "2026-11-29T20:30:00Z",
+          "checked_at": "2026-11-29T20:50:27Z"
         },
         {
-          "id": "topic-repo-santi-bnt--ewok",
-          "title": "santi-bnt/EWOK",
-          "url": "https://github.com/santi-bnt/EWOK",
-          "summary": "EWOK — A 3D-printed quadruped robot powered by NXP FRDM-KL25Z and ESP32, designed for physical locomotion, expressive OLED animations, wireless web control, and voice commands.",
+          "id": "topic-repo-woodoo-labs--kilopixel",
+          "title": "woodoo-labs/kilopixel",
+          "url": "https://github.com/woodoo-labs/kilopixel",
+          "summary": "Write HTML, get 60fps Canvas animations. A lightweight, zero-build Web Component framework for declarative graphics.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-11-29T20:24:59Z",
+          "checked_at": "2026-11-29T20:50:27Z"
+        },
+        {
+          "id": "topic-repo-sakib69-web--clinic-care-react",
+          "title": "sakib69-web/clinic-care-react",
+          "url": "https://github.com/sakib69-web/clinic-care-react",
+          "summary": "Responsive Healthcare & Clinic web application engineered with React 19, Vite, and Bootstrap 5. Features lazy-loaded routes, live physician filtering, controlled appointment & contact workflows, interactive FAQs, Swiper sliders, and AOS animations.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-11-29T20:19:45Z",
+          "checked_at": "2026-11-29T20:50:27Z"
+        },
+        {
+          "id": "topic-repo-shaurya-ey--personal-website",
+          "title": "Shaurya-ey/Personal-Website",
+          "url": "https://github.com/Shaurya-ey/Personal-Website",
+          "summary": "A personal Website with the use of Html, CSS and JavaScript including cool animations, buttons and all to introduce myself, my hobbies, work, blogs and many more...",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-11-29T20:42:59Z",
+          "checked_at": "2026-11-29T20:50:27Z"
+        },
+        {
+          "id": "topic-repo-gastonmonsalvo--spritium",
+          "title": "gastonmonsalvo/spritium",
+          "url": "https://github.com/gastonmonsalvo/spritium",
+          "summary": "Open-Source Pixel Art, Tilemap & Animation Studio for the web.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T06:57:44Z",
-          "checked_at": "2026-11-29T07:53:51Z"
-        },
-        {
-          "id": "topic-repo-zmlworks--stripe-wander-web",
-          "title": "zmlworks/stripe-wander-web",
-          "url": "https://github.com/zmlworks/stripe-wander-web",
-          "summary": "縞うろつき ブラウザ試作: Firefox add-on prototype, stripes moved only by CSS transform animations (no per-frame JS). Unsigned, AI-operated.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-11-29T06:56:42Z",
-          "checked_at": "2026-11-29T07:53:51Z"
-        },
-        {
-          "id": "topic-repo-lordprashil--liquid-glass-web",
-          "title": "lordprashil/LIQUID-GLASS-web",
-          "url": "https://github.com/lordprashil/LIQUID-GLASS-web",
-          "summary": "A clean, responsive personal website featuring a Liquid Glass-inspired design, smooth animations, and editable placeholder content. Built with HTML, CSS, and JavaScript.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T07:07:33Z",
-          "checked_at": "2026-11-29T07:53:51Z"
-        },
-        {
-          "id": "topic-repo-startknowledge--motionix",
-          "title": "startknowledge/Motionix",
-          "url": "https://github.com/startknowledge/Motionix",
-          "summary": "Motionix is a modern web animation platform built for developers and designers. It offers high-quality, ready-to-use animation templates including hover effects, scroll animations, page transitions, loaders, and UI motion presets. Motionix helps you build stunning, smooth, and high-performance web animations faster, without writing complex code.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T06:25:30Z",
-          "checked_at": "2026-11-29T07:53:51Z"
+          "published_at": "2026-11-29T20:05:46Z",
+          "checked_at": "2026-11-29T20:50:27Z"
         }
       ],
       "health": {
@@ -1166,8 +1177,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:51Z",
-      "last_attempt_at": "2026-11-29T07:53:53Z"
+      "checked_at": "2026-11-29T20:50:27Z",
+      "last_attempt_at": "2026-11-29T20:50:29Z"
     },
     {
       "id": "blender",
@@ -1176,6 +1187,50 @@
       "web_query": "Blender motion design",
       "items": [
         {
+          "id": "9f91990fdaeb469eed",
+          "title": "CG Cookie Cyber Sale: Inner Circle, CORE and Superhive courses",
+          "url": "https://www.blendernation.com/2026/11/29/cg-cookie-cyber-sale-inner-circle-core-and-superhive-courses/",
+          "summary": "CG Cookie is running its Cyber Sale until December 2, with $100 off an Inner Circle Annual membership, 35% off CORE for Blender 5.2 LTS and 35% off its standalone courses on Superhive. Source",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T18:00:00Z",
+          "checked_at": "2026-11-29T20:50:03Z"
+        },
+        {
+          "id": "422ba9c7e61f5d2f9e",
+          "title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
+          "url": "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print/",
+          "summary": "Emboss & Deboss Text Tool is a new Blender add-on for putting text on 3D-printed parts, such as names, part numbers, version marks or short labels. Source",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T14:00:00Z",
+          "checked_at": "2026-11-29T20:50:03Z"
+        },
+        {
+          "id": "08e290d3d228015c59",
+          "title": "EF Tools: 21 free browser-based tools for Blender artists",
+          "url": "https://www.blendernation.com/2026/11/29/ef-tools-21-free-browser-based-tools-for-blender-artists/",
+          "summary": "Enzo Freminet released EF Tools, a free set of 21 tools for 3D artists that run entirely in the browser. There is no account and nothing to install, and files are not uploaded. Source",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T11:00:00Z",
+          "checked_at": "2026-11-29T20:50:03Z"
+        },
+        {
+          "id": "522ecc799611fb705e",
+          "title": "Sculpting a Girl Marble Bust Statue in Blender",
+          "url": "https://www.blendernation.com/2026/11/29/sculpting-a-girl-marble-bust-statue-in-blender/",
+          "summary": "Ryan King shows his entire process for creating this Girl Marble Bust Statue in Blender, in a full tutorial of more than three hours. Ryan King writes: In this tutorial I will show you the entire process of how I create…",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T08:00:32Z",
+          "checked_at": "2026-11-29T20:50:03Z"
+        },
+        {
           "id": "skill-81dca9cf693d7864bd",
           "title": "Skill: motion-dev-animations-skill",
           "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
@@ -1183,7 +1238,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1194,7 +1249,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1205,7 +1260,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1216,7 +1271,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1227,7 +1282,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:23Z",
+          "published_at": "2026-11-29T07:55:01Z",
           "checked_at": null
         },
         {
@@ -1239,40 +1294,7 @@
           "source_name": "BlenderNation",
           "basis": "rss_excerpt",
           "published_at": "2026-11-28T16:00:00Z",
-          "checked_at": "2026-11-29T07:53:29Z"
-        },
-        {
-          "id": "c287badab960f3dce5",
-          "title": "Blender 5.3 splash screen study: explore the OVERGROWN production file",
-          "url": "https://www.blendernation.com/2026/11/28/blender-5-3-splash-screen-study-explore-the-overgrown-production-file/",
-          "summary": "Blender Studio dissects the Blender 5.3 splash screen file from OVERGROWN, which you can download under a CC-BY license to explore the gouache shader, the fur setup, painterly shadows and compositing. Source",
-          "kind": "topic_rss",
-          "source_name": "BlenderNation",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T12:00:31Z",
-          "checked_at": "2026-11-29T07:53:29Z"
-        },
-        {
-          "id": "72bedc92e31b8166f5",
-          "title": "Best of Blender Artists: 2026-48",
-          "url": "https://www.blendernation.com/2026/11/28/best-of-blender-artists-2026-48/",
-          "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on BlenderNation. Source",
-          "kind": "topic_rss",
-          "source_name": "BlenderNation",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T09:00:50Z",
-          "checked_at": "2026-11-29T07:53:29Z"
-        },
-        {
-          "id": "337347b30b16fa3734",
-          "title": "Audio Lip Sync Pro – audio-driven lip-sync blendshape animation",
-          "url": "https://www.blendernation.com/2026/11/28/audio-lip-sync-pro-audio-driven-lip-sync-blendshape-animation/",
-          "summary": "Nick Fisher released Audio Lip Sync Pro, a Blender add-on that generates lip-sync blendshape animation directly from audio clips, processed entirely on your own computer. Source",
-          "kind": "topic_rss",
-          "source_name": "BlenderNation",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T08:00:00Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "e4cc21e268351b6673",
@@ -1283,7 +1305,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-18T12:45:12Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "a0856d64957a231e0f",
@@ -1294,7 +1316,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-13T14:07:13Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "095d50b65d0f12d25d",
@@ -1305,7 +1327,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-03T10:37:30Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "900e199369b6bee06c",
@@ -1316,7 +1338,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-10-30T13:18:52Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "de8c72df8d1a2394b1",
@@ -1327,7 +1349,7 @@
           "source_name": "Three.js",
           "basis": "rss_excerpt",
           "published_at": "2026-10-30T08:03:18Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "a1f3db65653cf65854",
@@ -1338,7 +1360,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-10-14T12:26:59Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
           "id": "e5b60107e6763277b1",
@@ -1349,73 +1371,73 @@
           "source_name": "Codrops",
           "basis": "rss_excerpt",
           "published_at": "2026-09-12T08:40:31Z",
-          "checked_at": "2026-11-29T07:53:29Z"
+          "checked_at": "2026-11-29T20:50:03Z"
         },
         {
-          "id": "topic-repo-vibeclip--awesome-fable-5-2-videos",
-          "title": "VibeClip/awesome-fable-5-2-videos",
-          "url": "https://github.com/VibeClip/awesome-fable-5-2-videos",
-          "summary": "Awesome Claude Fable 5.2 videos, AI animation, motion graphics and prompts. Explore code-to-video, Three.js, Blender, Remotion, HyperFrames, 3D worlds, product films, explainers and games. Curated by VibeClip in 5 languages.",
+          "id": "topic-repo-ogneocortext--native-media-ai-studio",
+          "title": "ogneocortext/Native-Media-AI-Studio",
+          "url": "https://github.com/ogneocortext/Native-Media-AI-Studio",
+          "summary": "Full-stack music-video creation suite: React + Vite + Remotion frontend, FastAPI backend with ComfyUI integration, Unity/Blender MCP bridges for 3D scene generation and beat-synced animation, GPU-accelerated audio analysis, and an Obsidian knowledge library.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T06:47:46Z",
-          "checked_at": "2026-11-29T07:53:54Z"
+          "published_at": "2026-11-29T20:30:14Z",
+          "checked_at": "2026-11-29T20:50:29Z"
         },
         {
-          "id": "topic-repo-kltyton--blender-blockbench-animation-skill",
-          "title": "kltyton/blender-blockbench-animation-skill",
-          "url": "https://github.com/kltyton/blender-blockbench-animation-skill",
-          "summary": "Anti-stiffness Blender & Blockbench animation skill with domain handbooks, templates, and offline audit scripts (EN/ZH).",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T06:54:10Z",
-          "checked_at": "2026-11-29T07:53:54Z"
-        },
-        {
-          "id": "topic-repo-ammarjmahmood--ridge-airtag-wallet-3dprint",
-          "title": "ammarjmahmood/ridge-airtag-wallet-3dprint",
-          "url": "https://github.com/ammarjmahmood/ridge-airtag-wallet-3dprint",
-          "summary": "Parametric 3D-printable Ridge-style wallet with captive watch-bezel AirTag mount, hidden RFID keyfob, print-on-side PETG spring money clip, Blender renders, exploded animation & 1-plate Bambu P1S AMS .3mf",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-11-29T06:09:23Z",
-          "checked_at": "2026-11-29T07:53:54Z"
-        },
-        {
-          "id": "topic-repo-handlemotion--dilemma",
-          "title": "handlemotion/dilemma",
-          "url": "https://github.com/handlemotion/dilemma",
-          "summary": "Open source desktop app for animating 3D characters with full-body IK, that sends the animation back to Maya and Blender.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "AGPL-3.0",
-          "published_at": "2026-11-29T05:35:12Z",
-          "checked_at": "2026-11-29T07:53:54Z"
-        },
-        {
-          "id": "topic-repo-jiayang-buaa--blender-code-dioramas",
-          "title": "JiaYang-BUAA/blender-code-dioramas",
-          "url": "https://github.com/JiaYang-BUAA/blender-code-dioramas",
-          "summary": "16 pure-Python procedural 3D dioramas generated from scratch in Blender 5.2 (zero external assets) + animation & Android Motion Photo tools",
+          "id": "topic-repo-berretw--adm",
+          "title": "BerretW/ADM",
+          "url": "https://github.com/BerretW/ADM",
+          "summary": "ADM (Apparatus Drawable Model) — an open 3D asset format for games, with PBR materials, animation, physics metadata and Blender tools.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T04:19:38Z",
-          "checked_at": "2026-11-29T07:53:54Z"
+          "published_at": "2026-11-29T19:58:09Z",
+          "checked_at": "2026-11-29T20:50:29Z"
+        },
+        {
+          "id": "topic-repo-tolotratlt--blender-fbx6-ascii-import",
+          "title": "tolotratlt/blender-fbx6-ascii-import",
+          "url": "https://github.com/tolotratlt/blender-fbx6-ascii-import",
+          "summary": "Blender 5+ extension to import legacy FBX 6.1 ASCII files: meshes, materials, textures, cameras, lights, armatures and animation.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-11-29T19:57:15Z",
+          "checked_at": "2026-11-29T20:50:29Z"
+        },
+        {
+          "id": "topic-repo-malcom3d--pbraudio",
+          "title": "Malcom3D/pbrAudio",
+          "url": "https://github.com/Malcom3D/pbrAudio",
+          "summary": "Platform indipendent physically based rendered Audio synthesis and auralization suite for 3D animations, with Blender addon",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "GPL-3.0",
+          "published_at": "2026-11-29T19:51:18Z",
+          "checked_at": "2026-11-29T20:50:29Z"
+        },
+        {
+          "id": "topic-repo-m3trik--tentacle",
+          "title": "m3trik/tentacle",
+          "url": "https://github.com/m3trik/tentacle",
+          "summary": "Marking menus (pie menus) and tool panels for Maya and Blender: one hotkey-driven Qt interface for modeling, UV, animation and export.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "GPL-3.0",
+          "published_at": "2026-11-29T19:44:35Z",
+          "checked_at": "2026-11-29T20:50:29Z"
         }
       ],
       "health": {
         "rss": {
           "status": "ok",
-          "count": 16
+          "count": 17
         },
         "github": {
           "status": "ok",
@@ -1433,8 +1455,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:54Z",
-      "last_attempt_at": "2026-11-29T07:53:56Z"
+      "checked_at": "2026-11-29T20:50:29Z",
+      "last_attempt_at": "2026-11-29T20:50:31Z"
     },
     {
       "id": "comfyui",
@@ -1450,7 +1472,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1461,7 +1483,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1472,7 +1494,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1483,7 +1505,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1494,7 +1516,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1505,7 +1527,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1516,7 +1538,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1527,7 +1549,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1538,7 +1560,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1549,7 +1571,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1560,7 +1582,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1571,7 +1593,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1582,7 +1604,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1593,7 +1615,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1604,7 +1626,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1615,18 +1637,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1637,7 +1648,18 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-f935ce5ab6bcb2dd2d",
+          "title": "Skill: motion-design-skills",
+          "url": "https://github.com/iart-ai/motion-design-skills",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1648,7 +1670,7 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
@@ -1659,68 +1681,68 @@
           "kind": "topic_rss",
           "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-11-28T20:31:24Z",
+          "published_at": "2026-11-29T07:55:02Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-love530love--comfyui-studio",
-          "title": "love530love/comfyui-studio",
-          "url": "https://github.com/love530love/comfyui-studio",
-          "summary": "Qoder plugin: local ComfyUI MCP launchers and skills for image, video, and short-drama production",
+          "id": "topic-repo-ogneocortext--native-media-ai-studio",
+          "title": "ogneocortext/Native-Media-AI-Studio",
+          "url": "https://github.com/ogneocortext/Native-Media-AI-Studio",
+          "summary": "Full-stack music-video creation suite: React + Vite + Remotion frontend, FastAPI backend with ComfyUI integration, Unity/Blender MCP bridges for 3D scene generation and beat-synced animation, GPU-accelerated audio analysis, and an Obsidian knowledge library.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-11-29T07:44:24Z",
-          "checked_at": "2026-11-29T07:53:56Z"
+          "published_at": "2026-11-29T20:30:14Z",
+          "checked_at": "2026-11-29T20:50:32Z"
         },
         {
-          "id": "topic-repo-wee-todd--weetodd-studio",
-          "title": "wee-todd/WeeTodd-Studio",
-          "url": "https://github.com/wee-todd/WeeTodd-Studio",
-          "summary": "Standalone AI video and image studio for Apple Silicon, with Draw Things integration, native MLX features, and maintained ComfyUI nodes.",
+          "id": "topic-repo-modimorph--onegpu-longvideo",
+          "title": "modimorph/onegpu-longvideo",
+          "url": "https://github.com/modimorph/onegpu-longvideo",
+          "summary": "Long one-shot talking-head and cinematic video with native audio on one consumer GPU: joint audio-video DiT via ComfyUI, VSA sparse attention, streaming SPAN upscale, two-stage QA.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "Apache-2.0",
-          "published_at": "2026-11-29T07:22:23Z",
-          "checked_at": "2026-11-29T07:53:56Z"
+          "published_at": "2026-11-29T20:24:24Z",
+          "checked_at": "2026-11-29T20:50:32Z"
         },
         {
-          "id": "topic-repo-xiaodilj-dev--qianliu-video-workflows",
-          "title": "xiaodilj-dev/qianliu-video-workflows",
-          "url": "https://github.com/xiaodilj-dev/qianliu-video-workflows",
-          "summary": "Seedance 2.5 storyboards in Toonflow and ComfyUI, MiniMax H3 shot budgets in n8n, and Seedream 5.5 layers to PSD. 视频试拍与对账、海报拆层，以及美术可直接打开的三层 PSD 校验包。",
+          "id": "topic-repo-unlimitedediting--comfyui-sanalongliveglue",
+          "title": "UnlimitedEditing/ComfyUI-SanaLongLiveGlue",
+          "url": "https://github.com/UnlimitedEditing/ComfyUI-SanaLongLiveGlue",
+          "summary": "ComfyUI custom node for NVIDIA SANA-Video / LongSANA (LongLive): minute-long text-to-video, 2B 480p. No native ComfyUI support exists.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-11-29T20:07:08Z",
+          "checked_at": "2026-11-29T20:50:32Z"
+        },
+        {
+          "id": "topic-repo-lepetitprince716-prog--agent-genops",
+          "title": "lepetitprince716-prog/agent-genops",
+          "url": "https://github.com/lepetitprince716-prog/agent-genops",
+          "summary": "Agent-first methods, skills, and zero-custom-node ComfyUI starter workflows for running, debugging, and deploying local image and video models with coding agents (EN / 中文).",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "Apache-2.0",
+          "published_at": "2026-11-29T19:49:41Z",
+          "checked_at": "2026-11-29T20:50:32Z"
+        },
+        {
+          "id": "topic-repo-yuwechang--comfyui-video2sprite",
+          "title": "yuwechang/comfyui-video2sprite",
+          "url": "https://github.com/yuwechang/comfyui-video2sprite",
+          "summary": "Описание отсутствует.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-11-29T07:01:51Z",
-          "checked_at": "2026-11-29T07:53:56Z"
-        },
-        {
-          "id": "topic-repo-krist55555--ai-video-pipeline",
-          "title": "krist55555/ai-video-pipeline",
-          "url": "https://github.com/krist55555/ai-video-pipeline",
-          "summary": "End-to-end, code-driven pipeline for a stylized AI animated teaser: ComfyUI HTTP API batch generation, self-trained character LoRAs, controlled ablations, image-to-video, and a fully scripted ffmpeg post chain.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-11-29T06:47:34Z",
-          "checked_at": "2026-11-29T07:53:56Z"
-        },
-        {
-          "id": "topic-repo-visualxintelligence--motion-tools-and-skills",
-          "title": "VisualxIntelligence/motion-tools-and-skills",
-          "url": "https://github.com/VisualxIntelligence/motion-tools-and-skills",
-          "summary": "Agent skills, tools and guides for AI-assisted motion design: launch films, news explainers and music videos in Three.js + GSAP, HyperFrames, Remotion, Blender, Unreal and ComfyUI, with QA gates, sound, captions and licence notes.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-11-29T06:47:07Z",
-          "checked_at": "2026-11-29T07:53:56Z"
+          "published_at": "2026-11-29T19:42:08Z",
+          "checked_at": "2026-11-29T20:50:32Z"
         }
       ],
       "health": {
@@ -1744,8 +1766,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-11-29T07:53:56Z",
-      "last_attempt_at": "2026-11-29T07:53:58Z"
+      "checked_at": "2026-11-29T20:50:32Z",
+      "last_attempt_at": "2026-11-29T20:50:34Z"
     }
   ]
 }
