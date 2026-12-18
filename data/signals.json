@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:19:50Z",
+  "generated_at": "2026-12-18T22:24:11Z",
   "mode": "public_metadata_only",
   "schedule_minutes": 30,
   "sources": [
@@ -35,7 +35,7 @@
       "label": "Pouya Eti · новые видео",
       "platform": "youtube",
       "enabled": true,
-      "status": "ok",
+      "status": "cached",
       "count": 5,
       "config_signature": "63b934b73c2d",
       "last_attempt": "2026-12-18T22:19:50Z",
@@ -47,13 +47,13 @@
       "label": "Louise de Sadeleer · статьи",
       "platform": "rss",
       "enabled": true,
-      "status": "error",
+      "status": "backoff",
       "count": 1,
       "config_signature": "f1f189758c10",
       "last_attempt": "2026-12-18T22:19:50Z",
-      "error": "http_403",
       "last_success": "2026-12-18T05:51:45Z",
-      "next_check": "2026-12-19T04:19:50+00:00"
+      "next_check": "2026-12-19T04:19:50+00:00",
+      "error": "http_403"
     },
     {
       "id": "x-movez",
@@ -136,7 +136,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": false
     },
     {
       "id": "signal-bd63248950eb4984ba",
@@ -267,7 +268,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": false
     },
     {
       "id": "signal-973160f6755fc9e94b",
@@ -288,7 +290,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": false
     },
     {
       "id": "signal-00b4855a47c96707b4",
@@ -309,7 +312,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": false
     },
     {
       "id": "signal-f32e451b5d6e766bc8",
@@ -330,7 +334,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": false
     },
     {
       "id": "signal-b85c0be47119652fc1",
@@ -465,5 +470,5 @@
       "source_stale": true
     }
   ],
-  "network_calls": 2
+  "network_calls": 0
 }
