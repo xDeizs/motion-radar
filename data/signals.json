@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T06:23:06Z",
+  "generated_at": "2026-12-18T13:13:08Z",
   "mode": "public_metadata_only",
   "schedule_minutes": 30,
   "sources": [
@@ -12,9 +12,9 @@
       "status": "ok",
       "count": 5,
       "config_signature": "040b1222912c",
-      "last_attempt": "2026-12-18T06:23:06Z",
-      "last_success": "2026-12-18T06:23:06Z",
-      "next_check": "2026-12-18T06:53:06+00:00"
+      "last_attempt": "2026-12-18T13:13:08Z",
+      "last_success": "2026-12-18T13:13:08Z",
+      "next_check": "2026-12-18T13:43:08+00:00"
     },
     {
       "id": "hyperframes",
@@ -24,22 +24,21 @@
       "status": "ok",
       "count": 5,
       "config_signature": "b02bec891cfe",
-      "last_attempt": "2026-12-18T06:23:06Z",
-      "last_success": "2026-12-18T06:23:06Z",
-      "next_check": "2026-12-18T06:53:06+00:00"
+      "last_attempt": "2026-12-18T13:13:08Z",
+      "last_success": "2026-12-18T13:13:08Z",
+      "next_check": "2026-12-18T13:43:08+00:00"
     },
     {
       "id": "pouya",
       "label": "Pouya Eti · новые видео",
       "platform": "youtube",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "count": 5,
       "config_signature": "63b934b73c2d",
-      "last_attempt": "2026-12-18T06:23:06Z",
-      "error": "http_503",
-      "last_success": "2026-12-18T05:51:45Z",
-      "next_check": "2026-12-18T06:53:06+00:00"
+      "last_attempt": "2026-12-18T13:13:08Z",
+      "last_success": "2026-12-18T13:13:08Z",
+      "next_check": "2026-12-18T13:43:08+00:00"
     },
     {
       "id": "louise",
@@ -49,10 +48,10 @@
       "status": "error",
       "count": 1,
       "config_signature": "f1f189758c10",
-      "last_attempt": "2026-12-18T06:23:06Z",
+      "last_attempt": "2026-12-18T13:13:08Z",
       "error": "http_403",
       "last_success": "2026-12-18T05:51:45Z",
-      "next_check": "2026-12-18T12:23:06+00:00"
+      "next_check": "2026-12-18T19:13:08+00:00"
     },
     {
       "id": "x-movez",
@@ -129,14 +128,13 @@
       "basis": "metadata_only",
       "published_at": "2026-12-16T13:49:12Z",
       "seen_at": "2026-12-16T16:55:09Z",
-      "checked_at": "2026-12-18T05:51:45Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review",
-      "source_stale": true
+      "research_state": "needs_review"
     },
     {
       "id": "signal-bd63248950eb4984ba",
@@ -151,7 +149,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-15T11:08:02Z",
       "seen_at": "2026-12-15T11:54:41Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -172,7 +170,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-15T01:49:01Z",
       "seen_at": "2026-12-15T11:54:41Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -193,7 +191,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-14T15:25:05Z",
       "seen_at": "2026-12-15T11:54:41Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -214,7 +212,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-14T03:39:30Z",
       "seen_at": "2026-12-14T14:45:28Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -235,7 +233,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-13T20:09:05Z",
       "seen_at": "2026-12-14T14:45:28Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -256,14 +254,13 @@
       "basis": "metadata_only",
       "published_at": "2026-12-03T12:04:33Z",
       "seen_at": "2026-12-03T13:43:02Z",
-      "checked_at": "2026-12-18T05:51:45Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review",
-      "source_stale": true
+      "research_state": "needs_review"
     },
     {
       "id": "signal-973160f6755fc9e94b",
@@ -278,14 +275,13 @@
       "basis": "metadata_only",
       "published_at": "2026-11-25T12:00:14Z",
       "seen_at": "2026-11-25T14:50:42Z",
-      "checked_at": "2026-12-18T05:51:45Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review",
-      "source_stale": true
+      "research_state": "needs_review"
     },
     {
       "id": "signal-00b4855a47c96707b4",
@@ -300,14 +296,13 @@
       "basis": "metadata_only",
       "published_at": "2026-11-12T13:09:49Z",
       "seen_at": "2026-11-12T18:31:10Z",
-      "checked_at": "2026-12-18T05:51:45Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review",
-      "source_stale": true
+      "research_state": "needs_review"
     },
     {
       "id": "signal-f32e451b5d6e766bc8",
@@ -322,14 +317,13 @@
       "basis": "metadata_only",
       "published_at": "2026-11-11T10:09:08Z",
       "seen_at": "2026-11-11T13:59:56Z",
-      "checked_at": "2026-12-18T05:51:45Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review",
-      "source_stale": true
+      "research_state": "needs_review"
     },
     {
       "id": "signal-b85c0be47119652fc1",
@@ -344,7 +338,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-08T05:43:10Z",
       "seen_at": "2026-11-08T06:39:34Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -365,7 +359,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-08T05:43:10Z",
       "seen_at": "2026-11-08T06:39:34Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -386,7 +380,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-08T05:35:59Z",
       "seen_at": "2026-11-08T06:39:34Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -407,7 +401,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-07T03:22:35Z",
       "seen_at": "2026-11-08T06:39:34Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
@@ -428,7 +422,7 @@
       "basis": "metadata_only",
       "published_at": "2026-10-09T19:45:22Z",
       "seen_at": "2026-11-02T00:47:43Z",
-      "checked_at": "2026-12-18T06:23:06Z",
+      "checked_at": "2026-12-18T13:13:08Z",
       "tags": [
         "Новый сигнал",
         "github"
