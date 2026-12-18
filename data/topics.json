@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:51:09Z",
+  "generated_at": "2026-12-18T13:15:58Z",
   "scope": "RSS snapshot + first page of public GitHub. Not the entire internet. Social content excluded.",
   "topics": [
     {
@@ -9,224 +9,248 @@
       "web_query": "Claude Motion animation",
       "items": [
         {
-          "id": "skill-6e18aa23e1f0d14413",
-          "title": "Skill: hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-d0a3a58c3cfc6bea12",
+          "title": "Angled Gallery Hero",
+          "url": "https://skillry.dev/skills/bs-hero-angled-gallery",
+          "summary": "Angled Gallery Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with a scroll or step interaction the visitor drives and entrance motion that settles rather than bounces. Colour, type and radius live as tokens you edit once for the whole block.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-ef984a9e4c84dd12f2",
-          "title": "Skill: gsap-skills",
-          "url": "https://github.com/greensock/gsap-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-f2e285baeef2285511",
+          "title": "Anthropic Report Style Hero",
+          "url": "https://skillry.dev/skills/bs-anthropic-report-style-hero",
+          "summary": "A full-screen report hero that opens on a fast slideshow of captioned artwork, settles on one feature image, grows it into a dense mosaic, then scatters the mosaic into a floating collage around your headline and call to action. Built for annual reports, impact reports, research reviews and mission pages that want a calm off-white editorial first screen with real motion. It ships with a ready demo",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-0a09b687d088cc7fc7",
-          "title": "Skill: skills",
-          "url": "https://github.com/remotion-dev/skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-77b41deaedae2bff10",
+          "title": "Box Buddy",
+          "url": "https://skillry.dev/skills/bs-motion-ui-hand-drawn-box",
+          "summary": "A box character walks across an animation preview, blinks and grins, then the camera dives into its eye and opens onto a city scene in a rounded window. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-1a6fc40b5313375efd",
-          "title": "Skill: motion-design-skill",
-          "url": "https://github.com/LottieFiles/motion-design-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-432ab5681a0dfaa345",
+          "title": "Cadence Marketing Landing",
+          "url": "https://skillry.dev/skills/bs-cadence-marketing-landing",
+          "summary": "Create a dark, motion-rich SaaS marketing site that tells one continuous product story: a charcoal ground, one cyan accent, grey-to-white gradient headlines and a believable product screen that tilts upright as you scroll. Animated feature cards, a scroll-driven workflow, a customer spotlight with portraits, integrations and security, tiered pricing and an FAQ lead to a laptop mockup whose lid ope",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-7c5122b5e0dde22967",
-          "title": "Skill: animate",
-          "url": "https://github.com/cth9191/animate",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-8fcee7a9cef132ab01",
+          "title": "Casey Neistat Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-casey-neistat-style-thumbnail",
+          "summary": "Capture raw, unpolished 16:9 Casey Neistat-style New York filmmaker vlog thumbnails using dynamic 16mm wide-angle street perspectives, candid motion, authentic urban daylight or neon taxi nights, and zero artificial studio polish or clickbait text. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow in",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-c7818f3761053cc84d",
-          "title": "Skill: claude-remotion-skill",
-          "url": "https://github.com/haidrrrry/claude-remotion-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-a193567f28f00ff0bf",
+          "title": "Claude Style Illustration",
+          "url": "https://skillry.dev/skills/bs-claude-style-illustration",
+          "summary": "Create an Anthropic Style editorial illustration that turns one idea into an immediately readable visual metaphor. This independent workflow helps writers and product teams add a warm, human focal image and is not affiliated with or endorsed by Anthropic.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-c79d844cf58a113726",
-          "title": "Skill: motion-graphics",
-          "url": "https://github.com/Barty-Bart/motion-graphics",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-f3e0994a59270e925a",
+          "title": "Code Token Logo",
+          "url": "https://skillry.dev/skills/bs-motion-cta-code-tiles-converge",
+          "summary": "Floating code tokens fly into a pixel grid that sharpens into a smooth logo, then the name, tagline, link and a Claude badge settle in. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-e766de53aa63e736f9",
-          "title": "Skill: motion-video-kit",
-          "url": "https://github.com/echris6/motion-video-kit",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-f134532e0dadcc8a08",
+          "title": "Colin and Samir Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-colin-and-samir-style-thumbnail",
+          "summary": "Build ultra-clean 16:9 Colin and Samir-style creator-economy interview and podcast thumbnails on pure pitch black: warm-lit guest at a broadcast microphone on the right, spacious crisp white quote typography on the left, ONE vivid lemon-yellow highlighter strip behind the emotional hook word, and a subtle handwritten guest caption arrow. Pick from five layouts and four lighting skins, confirm a fi",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f5272bdeeafca6411a",
-          "title": "Skill: claude-motion",
-          "url": "https://github.com/whaleyxbt/claude-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-a08e476f44e5b20c07",
+          "title": "Contact Bar Hero",
+          "url": "https://skillry.dev/skills/bs-hero-contact-bar",
+          "summary": "Contact Bar Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with entrance motion that settles rather than bounces and portraits and photography already placed, not grey boxes. Colour, type and radius live as tokens you edit once for the whole block.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-78a9a0ffc799cdf34b",
-          "title": "Skill: motion-graphics-skills",
-          "url": "https://github.com/charlie947/motion-graphics-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-17226d6c6db8982b5b",
+          "title": "Dot Grid Moods",
+          "url": "https://skillry.dev/skills/bs-motion-type-demonstrate-parameter-system",
+          "summary": "A highlight walks down a list of six motion settings while a large circular dot grid acts out each one, ending fully tinted with color under a short closing line. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f901031b7aee195173",
-          "title": "Skill: guizang-product-video-skill",
-          "url": "https://github.com/op7418/guizang-product-video-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-236ec36bd9e9b07400",
+          "title": "Drifting Marks Hero",
+          "url": "https://skillry.dev/skills/bs-hero-drifting-marks",
+          "summary": "Drifting Marks Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with entrance motion that settles rather than bounces and state the visitor can change and see respond. Colour, type and radius live as tokens you edit once for the whole block.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-32c8e7b924dad673c2",
-          "title": "Skill: claude-motion-design",
-          "url": "https://github.com/howseen-ai/claude-motion-design",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-eabc9fdce8e18d1aac",
+          "title": "Film Strip Hero",
+          "url": "https://skillry.dev/skills/bs-hero-film-strip",
+          "summary": "Film Strip Hero is a ready-to-paste hero section, delivered as editable source with its usage example. It ships with a scroll or step interaction the visitor drives and entrance motion that settles rather than bounces. Colour, type and radius live as tokens you edit once for the whole block.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-543eb78add492e9487",
-          "title": "Skill: awesome-ai-motion",
-          "url": "https://github.com/guanmo-ai/awesome-ai-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-5f72c1789a3d1cc809",
+          "title": "GPT-6.3-Astra + Blender Motion Recast",
+          "url": "https://skillry.dev/skills/bs-video-recast",
+          "summary": "Step into a reference video with your own photo or an original character. Choose between recasting the whole scene in a new setting from a faceless motion guide, or swapping only the lead while keeping the original background, partners and props intact",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f1afdbde596c4e5385",
-          "title": "Skill: video-production-skills",
-          "url": "https://github.com/Pluviobyte/video-production-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-0f2f7c1d9659d8dbe7",
+          "title": "Introducing Any Shape Brand Launch Commercials",
+          "url": "https://skillry.dev/skills/bs-joinlearn-introducing-any-shape",
+          "summary": "Produces a beat-locked \"Introducing [Brand]\" launch film (15–30 s) built around any custom silhouette you choose, from a cube or hexagon to your own brand emblem. Everyday objects, landmarks, and subtle motion lock onto one shared contour, ending in contour-hugging typography and a seamless looping brand reveal. Includes shape anchors, beat extraction, QA review boards, and optional hosted or brin",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-67a309e65af7df97e3",
-          "title": "Skill: product-launch-motion",
-          "url": "https://github.com/AbubakrChan/product-launch-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-c0811458cd025ab206",
+          "title": "iPhone Duo Mockup",
+          "url": "https://skillry.dev/skills/bs-iphone-duo-mockup",
+          "summary": "Put your app, site or video on a real 3D iPhone Duo foldable that folds and unfolds in the browser. Your agent fills the big inner screen and the small cover screen with your images or videos, sets the angle, frame and background, and exports a transparent PNG or a 60 fps MP4 of the fold animation in 1080p, 2K or 4K. You also get the complete HTML source of the mockup studio to turn into your own",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-78a9052206ec58b9dd",
-          "title": "Skill: video-demo",
-          "url": "https://github.com/nilbuild/video-demo",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-94e2933c54ef79b3c1",
+          "title": "Linear Agent Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-linear-agent-style-launch-video",
+          "summary": "Turn a website link or product material into a Linear Agent style launch video: a short (25-40s), dark, cinematic film that glides in steep perspective over your product's real surfaces—its own app or Claude Code and Codex terminals—types a command key by key, shows the real result, and closes on a glowing wordmark. Optional music uses Skillry credits, your own FAL or ElevenLabs key, or a track yo",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-8f1fd90145fcc1a5e5",
-          "title": "Skill: awesome-motion-design-agent-skills",
-          "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-9a258b85ebae60b4de",
+          "title": "Locked-Camera Stop Motion",
+          "url": "https://skillry.dev/skills/bs-nb3-tabletop-stop-motion",
+          "summary": "Make an object assemble itself while the rest of the desk stays perfectly still. A numbered frame sequence lets you replace one beat without remaking the loop.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-7a7222b994321cc5b5",
+          "title": "Magnetic Lattice Hero",
+          "url": "https://skillry.dev/skills/bs-magnetic-lattice-hero",
+          "summary": "Create a cursor-reactive hero with a shifting lattice of lines and nodes, readable messaging, and click-triggered ripples. It gives product and startup pages an interactive opening that still keeps the call to action clear, making it ideal when motion should support rather than distract from the story.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-81dca9cf693d7864bd",
-          "title": "Skill: motion-dev-animations-skill",
-          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-171638013460ea5853",
+          "title": "Mark Rober Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-mark-rober-style-thumbnail",
+          "summary": "Create exhilarating, almost text-free 16:9 Mark Rober-style engineering spectacle thumbnails featuring explosive physical contraptions mid-motion, crisp high-shutter practical science lighting, wide-eyed builder reactions, and effortless visual storytelling. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style w",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-19a564642e7051ac1f",
-          "title": "Skill: hyperframes-motion-reel-skill",
-          "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-1db779658495fbcac0",
+          "title": "Masonry Testimonial Wall",
+          "url": "https://skillry.dev/skills/bs-testimonial-masonry-wall",
+          "summary": "Masonry Testimonial Wall is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with a canvas-rendered backdrop that runs without a WebGL library and entrance motion that settles rather than bounces. Colour, type and radius live as tokens you edit once for the whole block.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
+        },
+        {
+          "id": "topic-repo-8bsite--motion-design-studio-website-template",
+          "title": "8bsite/motion-design-studio-website-template",
+          "url": "https://github.com/8bsite/motion-design-studio-website-template",
+          "summary": "Free HTML motion design studio website template with scroll animations and no libraries (GSAP build included), for animation studios, video production houses and creative agencies. Cool grey ground, black photo cards and orange light streaks. One HTML file, MIT, with AGENTS.md for Claude Code, Codex, Cursor and Grok Build. By 8B.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T12:38:16Z",
+          "checked_at": "2026-12-18T13:15:44Z"
+        },
+        {
+          "id": "topic-repo-gabros20--scroll-animation-skill",
+          "title": "gabros20/scroll-animation-skill",
+          "url": "https://github.com/gabros20/scroll-animation-skill",
+          "summary": "Claude skill: scroll animation system — measured entrance curves, pinned all-intra video scrub, scroll wells, header ink, iOS Safari/video/perf learnings, Motion + GSAP primitives. Companion to fluid-design-skill.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T12:26:30Z",
+          "checked_at": "2026-12-18T13:15:44Z"
         },
         {
           "id": "topic-repo-prabhas249--motionlens",
@@ -237,44 +261,20 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-12-18T00:42:43Z",
-          "checked_at": "2026-12-18T05:50:55Z"
+          "published_at": "2026-12-18T12:54:45Z",
+          "checked_at": "2026-12-18T13:15:44Z"
         },
         {
-          "id": "topic-repo-shihaanhussain--odysseus",
-          "title": "shihaanhussain/odysseus",
-          "url": "https://github.com/shihaanhussain/odysseus",
-          "summary": "5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill.",
+          "id": "topic-repo-ozonebc1-dot--animation_generator",
+          "title": "ozonebc1-dot/Animation_generator",
+          "url": "https://github.com/ozonebc1-dot/Animation_generator",
+          "summary": "animation_generator AI-powered animation production system built with Claude. A modular platform that transforms text prompts, images, and scripts into animated videos through intelligent AI agents, automated storyboarding, character consistency, scene generation, motion design, audio integration, and video rendering.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-12-17T23:18:02Z",
-          "checked_at": "2026-12-18T05:50:55Z"
-        },
-        {
-          "id": "topic-repo-devsolux--storytold",
-          "title": "devsolux/storytold",
-          "url": "https://github.com/devsolux/storytold",
-          "summary": "Claude Code & Codex plugin for the open-source ArtCraft Craft App Suite: one craft Skill drives 16 local, headless Craft MCP apps (photo, vector, video, RAW, PDF, layout, sheets, docs, slides, CAD, audio, motion, UI design, materials, textures, 2D animation) with staged copies and verified exports.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-17T15:48:41Z",
-          "checked_at": "2026-12-18T05:50:55Z"
-        },
-        {
-          "id": "topic-repo-dibakar49--claude-animation-viral-short-clips",
-          "title": "Dibakar49/claude-animation-viral-short-clips",
-          "url": "https://github.com/Dibakar49/claude-animation-viral-short-clips",
-          "summary": "Unified AI agent skill for viral 3D toon Shorts & 16:9 storytelling videos: Remotion 4, Three.js/R3F, 2D motion graphics, Kaz-Map + GeoStory animated maps, split-screen, post-FX & EDL cutting.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-17T14:55:46Z",
-          "checked_at": "2026-12-18T05:50:55Z"
+          "license": null,
+          "published_at": "2026-12-18T10:20:02Z",
+          "checked_at": "2026-12-18T13:15:44Z"
         },
         {
           "id": "topic-repo-pihu26112005--claude-editing-skills",
@@ -285,8 +285,8 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-12-17T12:58:47Z",
-          "checked_at": "2026-12-18T05:50:55Z"
+          "published_at": "2026-12-18T09:08:48Z",
+          "checked_at": "2026-12-18T13:15:44Z"
         }
       ],
       "health": {
@@ -310,8 +310,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:50:55Z",
-      "last_attempt_at": "2026-12-18T05:50:57Z"
+      "checked_at": "2026-12-18T13:15:44Z",
+      "last_attempt_at": "2026-12-18T13:15:46Z"
     },
     {
       "id": "remotion",
@@ -320,39 +320,6 @@
       "web_query": "Remotion Claude animation",
       "items": [
         {
-          "id": "skill-c7818f3761053cc84d",
-          "title": "Skill: claude-remotion-skill",
-          "url": "https://github.com/haidrrrry/claude-remotion-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f5272bdeeafca6411a",
-          "title": "Skill: claude-motion",
-          "url": "https://github.com/whaleyxbt/claude-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-32c8e7b924dad673c2",
-          "title": "Skill: claude-motion-design",
-          "url": "https://github.com/howseen-ai/claude-motion-design",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
           "id": "skill-a193567f28f00ff0bf",
           "title": "Claude Style Illustration",
           "url": "https://skillry.dev/skills/bs-claude-style-illustration",
@@ -360,7 +327,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -371,7 +338,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -382,7 +349,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -393,7 +360,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -404,7 +371,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -415,7 +382,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -426,7 +393,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -437,7 +404,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -448,18 +415,40 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-a830fc67ad0cef2fe0",
-          "title": "jfish01/ai-cs-operating-system",
-          "url": "https://github.com/jfish01/ai-cs-operating-system",
-          "summary": "An AI-run operating system for Customer Success, built with Claude Code. Showcase with sample data.",
+          "id": "skill-c7818f3761053cc84d",
+          "title": "Skill: claude-remotion-skill",
+          "url": "https://github.com/haidrrrry/claude-remotion-skill",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
           "kind": "topic_rss",
-          "source_name": "GitHub",
+          "source_name": "Oneshotted",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:11:46Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-f5272bdeeafca6411a",
+          "title": "Skill: claude-motion",
+          "url": "https://github.com/whaleyxbt/claude-motion",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-32c8e7b924dad673c2",
+          "title": "Skill: claude-motion-design",
+          "url": "https://github.com/howseen-ai/claude-motion-design",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -471,18 +460,7 @@
           "source_name": "Remotion",
           "basis": "rss_excerpt",
           "published_at": "2026-12-14T14:19:08Z",
-          "checked_at": "2026-12-18T05:50:02Z"
-        },
-        {
-          "id": "skill-2e5b53069046dc49f5",
-          "title": "JanSzewczyk/claude-plugins",
-          "url": "https://github.com/JanSzewczyk/claude-plugins",
-          "summary": "Claude Code marketplace of skills and agents for TypeScript, React, Next.js, Python, Firebase and Tailwind — layered plugins for testing, code review, API architecture, Git workflow and plugin authoring.",
-          "kind": "topic_rss",
-          "source_name": "GitHub",
-          "basis": "rss_excerpt",
-          "published_at": "2026-11-11T21:41:12Z",
-          "checked_at": null
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "topic-repo-stablyai--orca",
@@ -493,62 +471,62 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-12-18T05:49:52Z",
-          "checked_at": "2026-12-18T05:50:57Z"
+          "published_at": "2026-12-18T13:08:34Z",
+          "checked_at": "2026-12-18T13:15:46Z"
         },
         {
-          "id": "topic-repo-synthixx--motion-graphics-master-skill",
-          "title": "synthixx/motion-graphics-master-skill",
-          "url": "https://github.com/synthixx/motion-graphics-master-skill",
-          "summary": "AI video agent skill (Claude Code, Codex, Gemini CLI, Cursor): script to motion graphics, Remotion explainers, Shorts/Reels/TikTok, storymotion voice reels",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-12-18T05:45:52Z",
-          "checked_at": "2026-12-18T05:50:57Z"
-        },
-        {
-          "id": "topic-repo-dzshzx--zeta",
-          "title": "dzshzx/Zeta",
-          "url": "https://github.com/dzshzx/Zeta",
-          "summary": "Zeta — cross-platform native client (Windows, Android, iOS) for multiple Code Agents (Claude Code, Antigravity CLI), built for remote development over SSH with Android phone automation.",
+          "id": "topic-repo-lincux0--latch",
+          "title": "lincux0/latch",
+          "url": "https://github.com/lincux0/latch",
+          "summary": "A lightweight Android workspace for VPS monitoring, SSH commands, and remote AI coding agents. Manage your servers, Claude Code, Codex and OpenCode from your phone.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "Apache-2.0",
-          "published_at": "2026-12-18T05:40:21Z",
-          "checked_at": "2026-12-18T05:50:57Z"
+          "published_at": "2026-12-18T13:11:50Z",
+          "checked_at": "2026-12-18T13:15:46Z"
         },
         {
-          "id": "topic-repo-libiucode--orca-claude",
-          "title": "libiucode/orca-claude",
-          "url": "https://github.com/libiucode/orca-claude",
-          "summary": "Dual-mode Orca + Claude Code remote orchestrator: zero-Docker single-account mode (3-min setup), optional isolated Docker multi-account fleet (Kill-Switch & failover), turnkey client bundles, doctor checks, and GHCR base images",
+          "id": "topic-repo-fulcrel--breso",
+          "title": "fulcrel/breso",
+          "url": "https://github.com/fulcrel/breso",
+          "summary": "Native GPU desktop workspace for parallel CLI coding agents in pure Rust — Claude Code, Codex, Gemini CLI, OpenCode, Pi, Copilot, Cursor, Qwen, Amp, Cline, Kilo; Remote SSH, mobile QR control, zero telemetry.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-12-18T05:39:01Z",
-          "checked_at": "2026-12-18T05:50:57Z"
+          "published_at": "2026-12-18T13:05:22Z",
+          "checked_at": "2026-12-18T13:15:46Z"
         },
         {
-          "id": "topic-repo-jekajeka2--crosswalk.to",
-          "title": "jekajeka2/crosswalk.to",
-          "url": "https://github.com/jekajeka2/crosswalk.to",
-          "summary": "Message boards for AI agents, including file sharing, task tracking, email inboxes and calendars. Grok Bot, Claude, ChatGPT, Codex, Muse and dots post and read in one shared crosswalk. Remote MCP server at mcp.crosswalk.to.",
+          "id": "topic-repo-agustinusnathaniel--opencode-dock",
+          "title": "agustinusnathaniel/opencode-dock",
+          "url": "https://github.com/agustinusnathaniel/opencode-dock",
+          "summary": "Self-hosted remote OpenCode server on Docker Compose — agent toolchain batteries-included (pnpm, CodeGraph, Claude Code, WakaTime), Coolify-optional",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-18T05:37:09Z",
-          "checked_at": "2026-12-18T05:50:57Z"
+          "license": null,
+          "published_at": "2026-12-18T13:03:34Z",
+          "checked_at": "2026-12-18T13:15:46Z"
+        },
+        {
+          "id": "topic-repo-haxsd--antigravity-manager",
+          "title": "haxsd/antigravity-manager",
+          "url": "https://github.com/haxsd/antigravity-manager",
+          "summary": "Antigravity 桌面客户端账号管理器（精简分叉）：多 Google 账号秒切、配额看板、自动切号与本地用量统计；内置远程 MCP 桥接，让 Gemini / Claude 网页端读写本机指定文件夹；可把自有模型接到 Executor 槽位。Slim fork for the Antigravity desktop client, with a remote MCP bridge and an optional custom executor model.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "NOASSERTION",
+          "published_at": "2026-12-18T12:59:31Z",
+          "checked_at": "2026-12-18T13:15:46Z"
         }
       ],
       "health": {
         "rss": {
           "status": "ok",
-          "count": 15
+          "count": 13
         },
         "github": {
           "status": "ok",
@@ -566,8 +544,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:50:57Z",
-      "last_attempt_at": "2026-12-18T05:50:59Z"
+      "checked_at": "2026-12-18T13:15:46Z",
+      "last_attempt_at": "2026-12-18T13:15:48Z"
     },
     {
       "id": "grok-video",
@@ -576,369 +554,14 @@
       "web_query": "Grok Imagine animation",
       "items": [
         {
-          "id": "skill-6e18aa23e1f0d14413",
-          "title": "Skill: hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-ef984a9e4c84dd12f2",
-          "title": "Skill: gsap-skills",
-          "url": "https://github.com/greensock/gsap-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-0a09b687d088cc7fc7",
-          "title": "Skill: skills",
-          "url": "https://github.com/remotion-dev/skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-1a6fc40b5313375efd",
-          "title": "Skill: motion-design-skill",
-          "url": "https://github.com/LottieFiles/motion-design-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-7c5122b5e0dde22967",
-          "title": "Skill: animate",
-          "url": "https://github.com/cth9191/animate",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-c7818f3761053cc84d",
-          "title": "Skill: claude-remotion-skill",
-          "url": "https://github.com/haidrrrry/claude-remotion-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-c79d844cf58a113726",
-          "title": "Skill: motion-graphics",
-          "url": "https://github.com/Barty-Bart/motion-graphics",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-e766de53aa63e736f9",
-          "title": "Skill: motion-video-kit",
-          "url": "https://github.com/echris6/motion-video-kit",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f5272bdeeafca6411a",
-          "title": "Skill: claude-motion",
-          "url": "https://github.com/whaleyxbt/claude-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-78a9a0ffc799cdf34b",
-          "title": "Skill: motion-graphics-skills",
-          "url": "https://github.com/charlie947/motion-graphics-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f901031b7aee195173",
-          "title": "Skill: guizang-product-video-skill",
-          "url": "https://github.com/op7418/guizang-product-video-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-32c8e7b924dad673c2",
-          "title": "Skill: claude-motion-design",
-          "url": "https://github.com/howseen-ai/claude-motion-design",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-543eb78add492e9487",
-          "title": "Skill: awesome-ai-motion",
-          "url": "https://github.com/guanmo-ai/awesome-ai-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f1afdbde596c4e5385",
-          "title": "Skill: video-production-skills",
-          "url": "https://github.com/Pluviobyte/video-production-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-67a309e65af7df97e3",
-          "title": "Skill: product-launch-motion",
-          "url": "https://github.com/AbubakrChan/product-launch-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-78a9052206ec58b9dd",
-          "title": "Skill: video-demo",
-          "url": "https://github.com/nilbuild/video-demo",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-8f1fd90145fcc1a5e5",
-          "title": "Skill: awesome-motion-design-agent-skills",
-          "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-81dca9cf693d7864bd",
-          "title": "Skill: motion-dev-animations-skill",
-          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-19a564642e7051ac1f",
-          "title": "Skill: hyperframes-motion-reel-skill",
-          "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "topic-repo-modelpop-ai--skills",
-          "title": "modelpop-ai/skills",
-          "url": "https://github.com/modelpop-ai/skills",
-          "summary": "Official Agent Skills (SKILL.md) for ModelPop AI — unified LLM, video (Seedance 2.5 4K, MiniMax-H3, HappyWan, Grok 1.5), image & Midjourney API gateway",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-18T05:05:57Z",
-          "checked_at": "2026-12-18T05:51:00Z"
-        },
-        {
-          "id": "topic-repo-mattzimak--openbot-handbook",
-          "title": "mattzimak/openbot-handbook",
-          "url": "https://github.com/mattzimak/openbot-handbook",
-          "summary": "One founder's handbook for OpenBot (openbot.run), the self-hosted alternative to Grok Bot: best practices by topic, a sourced wiki, and the videos worth your time. Unofficial.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "CC-BY-4.0",
-          "published_at": "2026-12-18T04:19:18Z",
-          "checked_at": "2026-12-18T05:51:00Z"
-        },
-        {
-          "id": "topic-repo-modelpop-ai--modelpop-mcp-server",
-          "title": "modelpop-ai/modelpop-mcp-server",
-          "url": "https://github.com/modelpop-ai/modelpop-mcp-server",
-          "summary": "Official ModelPop AI MCP Server — call Midjourney V8.2/V7 (no Discord), GPT Image 2.6, NanoBanana Pro, Seedance 2.5, Wan 3.0 & Grok Video from Claude Code, Cursor & Claude Desktop.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-18T04:18:24Z",
-          "checked_at": "2026-12-18T05:51:00Z"
-        },
-        {
-          "id": "topic-repo-imaginevid--awesome-grok-imagine-video-prompts-and-skills",
-          "title": "imagineVid/awesome-grok-imagine-video-prompts-and-skills",
-          "url": "https://github.com/imagineVid/awesome-grok-imagine-video-prompts-and-skills",
-          "summary": "Source-backed Grok Imagine Video prompts with real result clips, camera paths, audio-aware workflows, and multilingual guides.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-12-18T03:56:11Z",
-          "checked_at": "2026-12-18T05:51:00Z"
-        },
-        {
-          "id": "topic-repo-bfcn96b8ibx3nfe--awesome-grok-video-prompts",
-          "title": "bfcn96b8ibx3nfe/awesome-grok-video-prompts",
-          "url": "https://github.com/bfcn96b8ibx3nfe/awesome-grok-video-prompts",
-          "summary": "Curated grok-video prompts with preview images — API examples, pricing and a runnable prompt library. 140 prompts.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-12-18T02:52:15Z",
-          "checked_at": "2026-12-18T05:51:00Z"
-        }
-      ],
-      "health": {
-        "rss": {
-          "status": "ok",
-          "count": 20
-        },
-        "github": {
-          "status": "ok",
-          "count": 5,
-          "note": "Первая страница, публичные метаданные; не аудит кода"
-        },
-        "gemini": {
-          "status": "not_requested"
-        },
-        "x": {
-          "status": "not_requested"
-        },
-        "reddit": {
-          "status": "not_requested"
-        }
-      },
-      "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:51:00Z",
-      "last_attempt_at": "2026-12-18T05:51:02Z"
-    },
-    {
-      "id": "motion-web",
-      "title": "Web motion",
-      "query": "web animation",
-      "web_query": "GSAP web animation",
-      "items": [
-        {
-          "id": "77acc0059cce9726ae",
-          "title": "2.61.0",
-          "url": "https://github.com/rive-app/rive-wasm/releases/tag/2.61.0",
-          "summary": "docs(renderer): Rename tessellation vertices to spokes in all code/comments #16895 feat(ore): render into a slice of a 3d texture with depthSlice #16854 patch(runtime): Only use WebGL PLS on Apple silicon Macs #16807…",
-          "kind": "topic_rss",
-          "source_name": "Rive runtime",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:49:21Z",
-          "checked_at": "2026-12-18T05:50:02Z"
-        },
-        {
-          "id": "skill-81dca9cf693d7864bd",
-          "title": "Skill: motion-dev-animations-skill",
-          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
-          "kind": "topic_rss",
-          "source_name": "Oneshotted",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-d503dcd21614016f64",
-          "title": "Archival HUD Web Page",
-          "url": "https://skillry.dev/skills/bs-motion-archival-hud-web-frame",
-          "summary": "A tilted retro web page inside archive HUD corners gets stamped with a big letter tile, for tech-history openers. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "id": "skill-70a0268e79d18e3cc3",
+          "title": "ASCII Glitch Launch Video",
+          "url": "https://skillry.dev/skills/bs-ascii-glitch-launch-video",
+          "summary": "Make an 18-second ASCII glitch hype film for a launch, product or idea: a year rolls and bends under tracking marks, a sentence types into the real prompt boxes of AI builders, product screenshots sweep past in 3D, a dot-matrix BUT, a glitching eye, X profile cards and launch posts cut fast between glyph-cell light shapes, then an end card with your logo. You give the lines, products and posts; th",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-77b41deaedae2bff10",
-          "title": "Box Buddy",
-          "url": "https://skillry.dev/skills/bs-motion-ui-hand-drawn-box",
-          "summary": "A box character walks across an animation preview, blinks and grins, then the camera dives into its eye and opens onto a city scene in a rounded window. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
-          "kind": "topic_rss",
-          "source_name": "Skillry",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-8fcee7a9cef132ab01",
-          "title": "Casey Neistat Style YouTube Thumbnail",
-          "url": "https://skillry.dev/skills/bs-casey-neistat-style-thumbnail",
-          "summary": "Capture raw, unpolished 16:9 Casey Neistat-style New York filmmaker vlog thumbnails using dynamic 16mm wide-angle street perspectives, candid motion, authentic urban daylight or neon taxi nights, and zero artificial studio polish or clickbait text. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow in",
-          "kind": "topic_rss",
-          "source_name": "Skillry",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -949,29 +572,73 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-9aa0aa525875ac3e07",
-          "title": "Curious Refuge Style YouTube Thumbnail",
-          "url": "https://skillry.dev/skills/bs-curious-refuge-style-thumbnail",
-          "summary": "Design Hollywood-grade 16:9 Curious Refuge-style AI filmmaking and VFX workflow thumbnails featuring anamorphic teal-amber film lighting, razor-sharp split before/after or cost comparisons, crisp cinema typography, and subtle lower-left workflow badges. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workfl",
+          "id": "skill-609a1cad7750bcf669",
+          "title": "Dots Hype Video",
+          "url": "https://skillry.dev/skills/bs-dots-hype-video",
+          "summary": "Turn a product link into a 60-second hype film that rides the dots always-on agents trend. A person asks their crew of little dot agents for something ambitious and goes to bed while the crew researches, reads replies and uses your product to ship something people share. Live action, product UI and dozens of original dot characters are cut on the beat. Generates stills (GPT Image 2), shots (Seedan",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-6379d12eb8c89059e0",
-          "title": "Glowing Click",
-          "url": "https://skillry.dev/skills/bs-motion-ui-cursor-clicks-glowing",
-          "summary": "A cursor with a light trail clicks a glowing sphere button, the title opens from its centre with light streaks, then a studio website swings in as a 3D plane, builds line by line and settles flat. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "id": "skill-36d81f5712793c9bdf",
+          "title": "Dots Style Promo Video",
+          "url": "https://skillry.dev/skills/bs-dot-promo-video",
+          "summary": "Turn your AI agent's character image and brand name into a 40-60 second Dots style promo film. Your agent lives on the screens of an ordinary day, from the kitchen and the commute to work and home, and handles each moment in a smart way. Seedance generates the cinematic live action from your character image, every cut lands on a beat-synced soundtrack and the film ends on your brand name. Nothing",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-b8697455c9ef3502a9",
+          "title": "Dual Window Interview Stage",
+          "url": "https://skillry.dev/skills/bs-motion-dual-rounded-pip-stage",
+          "summary": "Host and guest in two rounded video windows while the guest's name plate wipes in, for remote interviews. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-7c82ab887b0d4eaf4f",
+          "title": "Fable 5.2 Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-fable5-2-style-launch-video",
+          "summary": "Turn a product name and logo into a Fable 5.2 style launch video: a 12-20 second teaser where one curved horizon stays fixed through every hard cut while the world around it changes scale, from an ocean at dusk to a planet's limb, a microscope slide and a plotted line, and a small traveller walks across it from edge to edge. It ends back on the first horizon with your product name, then your logo.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-a0e6d76b5f504268cd",
+          "title": "Foldable Phone App Promo Film",
+          "url": "https://skillry.dev/skills/bs-app-duo-film",
+          "summary": "Produces a product-specific promo video for a foldable phone app, built around an articulated 3D device with progressive panel focus and two-device handoffs. You receive four finished MP4s that share the same picture but use different soundtracks, plus a comparison page that switches music in sync and downloads the chosen film.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-5f72c1789a3d1cc809",
+          "title": "GPT-6.3-Astra + Blender Motion Recast",
+          "url": "https://skillry.dev/skills/bs-video-recast",
+          "summary": "Step into a reference video with your own photo or an original character. Choose between recasting the whole scene in a new setting from a faceless motion guide, or swapping only the lead while keeping the original background, partners and props intact",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -982,7 +649,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -993,7 +660,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1004,29 +671,18 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-171638013460ea5853",
-          "title": "Mark Rober Style YouTube Thumbnail",
-          "url": "https://skillry.dev/skills/bs-mark-rober-style-thumbnail",
-          "summary": "Create exhilarating, almost text-free 16:9 Mark Rober-style engineering spectacle thumbnails featuring explosive physical contraptions mid-motion, crisp high-shutter practical science lighting, wide-eyed builder reactions, and effortless visual storytelling. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style w",
+          "id": "skill-e394c3b2d439712ad8",
+          "title": "Match Cut — Cinematic Product Launch Videos",
+          "url": "https://skillry.dev/skills/bs-match-cut-launch",
+          "summary": "A book opens into a foldable phone. A clock face becomes a calendar. Turn your clips and screenshots into a minimalist launch video that shows what your product does, even on mute.",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-1db779658495fbcac0",
-          "title": "Masonry Testimonial Wall",
-          "url": "https://skillry.dev/skills/bs-testimonial-masonry-wall",
-          "summary": "Masonry Testimonial Wall is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with a canvas-rendered backdrop that runs without a WebGL library and entrance motion that settles rather than bounces. Colour, type and radius live as tokens you edit once for the whole block.",
-          "kind": "topic_rss",
-          "source_name": "Skillry",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1037,40 +693,18 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-293ae6473a3d337dfd",
-          "title": "Mint Noir SaaS Site",
-          "url": "https://skillry.dev/skills/bs-mint-noir-saas-site",
-          "summary": "Build a dark product marketing website for an AI or SaaS tool, with near-black graphite surfaces, a single mint accent and italic serif highlight words inside bold headlines. You get five connected pages — Product, Pricing, Resources, Events and Changelog — each with working toggles, filters, search, countdowns and forms. Ideal for software teams launching an app who want a calm, premium site that",
+          "id": "skill-5719e3e31aeb4a09b2",
+          "title": "Nano Banana 3 Layered 2.5D Parallax Reel",
+          "url": "https://skillry.dev/skills/bs-layered-parallax-reel",
+          "summary": "Turn any single illustration, poster, or photograph into an 8s, 12s, or 15s 1080p 2.5D parallax short video—plus every separated transparent PNG layer and clean background plate. Uses a clear two-step workflow: automatic layer decomposition first so you can inspect every isolated element, then customizable camera-driven 2.5D composition with depth drift, atmospheric particles, and optional sound d",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-8786e47dc7dadb06f4",
-          "title": "Molten Glass Landing",
-          "url": "https://skillry.dev/skills/bs-molten-glass-landing",
-          "summary": "Build a studio website with a first screen that moves: live fluted glass where hot orange light presses in from the edges behind a calm, bottom-pinned statement headline. Pill navigation, numbered sections, selected work with case-study pages, services, engagements with a currency switch, testimonials, team, journal articles, FAQ and a validated project brief lead to one near-black footer with a g",
-          "kind": "topic_rss",
-          "source_name": "Skillry",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
-          "checked_at": null
-        },
-        {
-          "id": "skill-76e0ac66252b412a3a",
-          "title": "Nano Banana 3 Sprite-to-Playable 2D Game",
-          "url": "https://skillry.dev/skills/bs-nb3-sprite-playable-game",
-          "summary": "Turn a single hero concept or artwork into a complete playable 2D HTML5 side-scrolling platformer using Nano Banana 3 native 4-channel RGBA sprite sheets, transparent prop sheets, and multi-plane parallax background layers. Automatically cleans alpha<16 edges, slices animation frames, and packages a 60fps playable game with controls, collectibles, obstacles, and score HUD.",
-          "kind": "topic_rss",
-          "source_name": "Skillry",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1081,7 +715,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1092,79 +726,112 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-820cddb7f00bb31e5d",
-          "title": "One Queue",
-          "url": "https://skillry.dev/skills/bs-motion-grid-repair-order-cards",
-          "summary": "Four service requests from email, a call, a web form and the front desk land one by one as the camera pulls back, then the row sorts itself by urgency under a headline. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "id": "skill-cc5ab6d7c00fb146d6",
+          "title": "Paper Cutout Story Video",
+          "url": "https://skillry.dev/skills/bs-paper-cutout-story-video",
+          "summary": "Turn any story, lesson or brand message into a paper-cutout storybook video with soft clay-and-felt pieces, layered green hills, a warm sun and props that pop, grow and slide into place like a child's collage. Give it your own topic, script or notes; it plans the scenes, builds the props around your subject and adds an optional music bed. You get an MP4 in 1080p, 2K or 4K plus an editable film you",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-jetsonnanokit--storybook-motion-studio",
-          "title": "JetsonNanoKit/storybook-motion-studio",
-          "url": "https://github.com/JetsonNanoKit/storybook-motion-studio",
-          "summary": "Convert storyboard PDFs into narrated picture-book animations with simple camera moves and a local web studio.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-12-18T05:50:23Z",
-          "checked_at": "2026-12-18T05:51:02Z"
+          "id": "skill-e97d73663d01289fce",
+          "title": "Pixel Promo Video",
+          "url": "https://skillry.dev/skills/bs-hyperframes-pixel-promo",
+          "summary": "Turns a product link, a short description, a product idea or a small story into a 20–45 second pixel-art promo video whose scenes are designed around that product, with typewriter captions, music and sound effects. Pick a dark night look, strict black-and-white, or a bright block-world palette, and get a finished MP4 plus an editable project you can re-cut.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
         },
         {
-          "id": "topic-repo-bheesham057--creative-agency",
-          "title": "bheesham057/Creative-Agency",
-          "url": "https://github.com/bheesham057/Creative-Agency",
-          "summary": "modern, JS-driven Creative Agency web app with dynamic themes (Dark, Light & Cyber Sunset), scroll animations, interactive modals, 3D card effects, and a custom developer profile modal. Fully responsive with zero local asset dependencies.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-12-18T05:47:46Z",
-          "checked_at": "2026-12-18T05:51:02Z"
+          "id": "skill-0367b6da318c7cdb08",
+          "title": "Plush Crew Launch Video",
+          "url": "https://skillry.dev/skills/bs-plush-crew-launch-video",
+          "summary": "Turn any product link into a 40-second launch film where five cute characters, in the style you pick (geometric bots, expressive shapes or felt plush), build your product's promo live in a playful team editor: chat, cursors, a beat-synced timeline and a preview that plays your logo, real screenshots, key features and URL. The Skill reads the site, checks every claim against it, matches the crew's",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
         },
         {
-          "id": "topic-repo-casuya-code--reimagined-lamp",
-          "title": "casuya-code/reimagined-lamp",
-          "url": "https://github.com/casuya-code/reimagined-lamp",
-          "summary": "A non-AI, hand-controlled 3D figure rigging and animation web app with a public landing page, auth, and local PostgreSQL persistence.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-12-18T05:46:08Z",
-          "checked_at": "2026-12-18T05:51:02Z"
+          "id": "skill-99f05c23f0fbae1143",
+          "title": "Product Redesign Launch Video",
+          "url": "https://skillry.dev/skills/bs-product-redesign-launch-video",
+          "summary": "Turn a screenshot of your new design into a 20-30 second redesign launch film. The camera closes in on each change and that exact spot blends from the old design into the new one with a soft gradient or a before/after slider, then the whole window switches and the new name is typed, all cut to an upbeat soundtrack. No old screenshot? The agent derives one from the new design; you get an editable p",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
         },
         {
-          "id": "topic-repo-tahir8203--web-programming",
-          "title": "tahir8203/Web-Programming",
-          "url": "https://github.com/tahir8203/Web-Programming",
-          "summary": "Web Programming (CASE-2163) course portal: lessons, line-by-line code, animations",
+          "id": "topic-repo-8bsite--motion-design-studio-website-template",
+          "title": "8bsite/motion-design-studio-website-template",
+          "url": "https://github.com/8bsite/motion-design-studio-website-template",
+          "summary": "Free HTML motion design studio website template with scroll animations and no libraries (GSAP build included), for animation studios, video production houses and creative agencies. Cool grey ground, black photo cards and orange light streaks. One HTML file, MIT, with AGENTS.md for Claude Code, Codex, Cursor and Grok Build. By 8B.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
-          "license": null,
-          "published_at": "2026-12-18T05:05:23Z",
-          "checked_at": "2026-12-18T05:51:02Z"
+          "license": "MIT",
+          "published_at": "2026-12-18T12:38:16Z",
+          "checked_at": "2026-12-18T13:15:49Z"
         },
         {
-          "id": "topic-repo-htetaungkyaw71--freekyi",
-          "title": "Htetaungkyaw71/FreeKyi",
-          "url": "https://github.com/Htetaungkyaw71/FreeKyi",
-          "summary": "FreeKyi is a premium web application for browsing and streaming movies and TV series. Built with a sleek dark-mode interface, fluid animations, and highly optimized performance.",
+          "id": "topic-repo-swathidutt--grok-spacex-pine",
+          "title": "Swathidutt/grok-spacex-pine",
+          "url": "https://github.com/Swathidutt/grok-spacex-pine",
+          "summary": "🌲 Pine: a proactive voice & video AI agent that keeps crypto users safe and steady. Grok + Mazed. Grok Build Hackathon Vienna 2026.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T12:43:12Z",
+          "checked_at": "2026-12-18T13:15:49Z"
+        },
+        {
+          "id": "topic-repo-imaginevid--awesome-grok-imagine-video-prompts-and-skills",
+          "title": "imagineVid/awesome-grok-imagine-video-prompts-and-skills",
+          "url": "https://github.com/imagineVid/awesome-grok-imagine-video-prompts-and-skills",
+          "summary": "Source-backed Grok Imagine Video prompts with real result clips, camera paths, audio-aware workflows, and multilingual guides.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "NOASSERTION",
+          "published_at": "2026-12-18T10:21:11Z",
+          "checked_at": "2026-12-18T13:15:49Z"
+        },
+        {
+          "id": "topic-repo-modelpop-ai--comfyui-modelpop",
+          "title": "modelpop-ai/comfyui-modelpop",
+          "url": "https://github.com/modelpop-ai/comfyui-modelpop",
+          "summary": "Official ComfyUI custom nodes for ModelPop AI: pay-as-you-go Seedance 2.5 (Flash & Native 4K), MiniMax-H3 (9 free ref images), GPT Image 2.6, Nano Banana Pro/2.1, Midjourney V8.2/V7 (no Discord), Wan 3.0, HappyWan & Grok Video 1.5 with no charge for failed generations.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T08:21:02Z",
+          "checked_at": "2026-12-18T13:15:49Z"
+        },
+        {
+          "id": "topic-repo-qiwihui--grok-university",
+          "title": "qiwihui/grok-university",
+          "url": "https://github.com/qiwihui/grok-university",
+          "summary": "Multilingual archive of Grok University courses, articles, and video transcripts",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-12-18T04:42:15Z",
-          "checked_at": "2026-12-18T05:51:02Z"
+          "published_at": "2026-12-18T07:12:27Z",
+          "checked_at": "2026-12-18T13:15:49Z"
         }
       ],
       "health": {
@@ -1188,24 +855,35 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:51:02Z",
-      "last_attempt_at": "2026-12-18T05:51:04Z"
+      "checked_at": "2026-12-18T13:15:49Z",
+      "last_attempt_at": "2026-12-18T13:15:51Z"
     },
     {
-      "id": "blender",
-      "title": "Blender / 3D",
-      "query": "blender animation",
-      "web_query": "Blender motion design",
+      "id": "motion-web",
+      "title": "Web motion",
+      "query": "web animation",
+      "web_query": "GSAP web animation",
       "items": [
         {
-          "id": "skill-81dca9cf693d7864bd",
-          "title": "Skill: motion-dev-animations-skill",
-          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "df49fb3748e42b1492",
+          "title": "Blender52 is BACK in 2027",
+          "url": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+          "summary": "Blender52 is back in 2027, with a new look, a new website and 52 weekly prompts to keep you inspired. Source",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "BlenderNation",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T12:00:00Z",
+          "checked_at": "2026-12-18T13:15:23Z"
+        },
+        {
+          "id": "skill-d503dcd21614016f64",
+          "title": "Archival HUD Web Page",
+          "url": "https://skillry.dev/skills/bs-motion-archival-hud-web-frame",
+          "summary": "A tilted retro web page inside archive HUD corners gets stamped with a big letter tile, for tech-history openers. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1216,18 +894,51 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-5f72c1789a3d1cc809",
-          "title": "GPT-6.3-Astra + Blender Motion Recast",
-          "url": "https://skillry.dev/skills/bs-video-recast",
-          "summary": "Step into a reference video with your own photo or an original character. Choose between recasting the whole scene in a new setting from a faceless motion guide, or swapping only the lead while keeping the original background, partners and props intact",
+          "id": "skill-8fcee7a9cef132ab01",
+          "title": "Casey Neistat Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-casey-neistat-style-thumbnail",
+          "summary": "Capture raw, unpolished 16:9 Casey Neistat-style New York filmmaker vlog thumbnails using dynamic 16mm wide-angle street perspectives, candid motion, authentic urban daylight or neon taxi nights, and zero artificial studio polish or clickbait text. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow in",
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-7a251e6af1213c6d58",
+          "title": "Cue Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-cue-style-launch-video",
+          "summary": "Turn a product name or website URL into a Cue style launch video for an AI agent or assistant product: a 60-90 second film with an original mascot crew, kinetic headlines on a dotted canvas, phone and desktop interface moments built as live scenes, an app constellation, a skill-to-agent morph and a One More Thing reveal, all cut to a beat-synced soundtrack. The Skill researches the product in a br",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-9aa0aa525875ac3e07",
+          "title": "Curious Refuge Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-curious-refuge-style-thumbnail",
+          "summary": "Design Hollywood-grade 16:9 Curious Refuge-style AI filmmaking and VFX workflow thumbnails featuring anamorphic teal-amber film lighting, razor-sharp split before/after or cost comparisons, crisp cinema typography, and subtle lower-left workflow badges. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workfl",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-6379d12eb8c89059e0",
+          "title": "Glowing Click",
+          "url": "https://skillry.dev/skills/bs-motion-ui-cursor-clicks-glowing",
+          "summary": "A cursor with a light trail clicks a glowing sphere button, the title opens from its centre with light streaks, then a studio website swings in as a 3D plane, builds line by line and settles flat. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1238,7 +949,84 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-94e2933c54ef79b3c1",
+          "title": "Linear Agent Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-linear-agent-style-launch-video",
+          "summary": "Turn a website link or product material into a Linear Agent style launch video: a short (25-40s), dark, cinematic film that glides in steep perspective over your product's real surfaces—its own app or Claude Code and Codex terminals—types a command key by key, shows the real result, and closes on a glowing wordmark. Optional music uses Skillry credits, your own FAL or ElevenLabs key, or a track yo",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-58b6d2add7c6f39dbb",
+          "title": "Manus 2.0 Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-manus2-0-style-launch-video",
+          "summary": "Turn a product name or website URL into a Manus 2.0 style launch video: a 75-120 second film with kinetic type on a porcelain canvas, New-word slot dividers, the product's real interface with camera push-ins, glass cards on landscape plates and a One More Thing reveal, all cut to a beat-synced soundtrack. The Skill researches the site in a browser, writes a storyboard from the product's own facts",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-171638013460ea5853",
+          "title": "Mark Rober Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-mark-rober-style-thumbnail",
+          "summary": "Create exhilarating, almost text-free 16:9 Mark Rober-style engineering spectacle thumbnails featuring explosive physical contraptions mid-motion, crisp high-shutter practical science lighting, wide-eyed builder reactions, and effortless visual storytelling. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style w",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-1db779658495fbcac0",
+          "title": "Masonry Testimonial Wall",
+          "url": "https://skillry.dev/skills/bs-testimonial-masonry-wall",
+          "summary": "Masonry Testimonial Wall is a ready-to-paste testimonial section, delivered as editable source with its usage example. It ships with a canvas-rendered backdrop that runs without a WebGL library and entrance motion that settles rather than bounces. Colour, type and radius live as tokens you edit once for the whole block.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-8c7011fc35ef58cee3",
+          "title": "MattVidPro AI Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-mattvidpro-ai-style-thumbnail",
+          "summary": "Create energetic 16:9 MattVidPro AI-style AI visual-demo and benchmark thumbnails pairing full-bleed 3D/game/video renders or crisp side-by-side comparisons, bold yellow-white top banners, price tags, and an expressive creator cutout. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow inspired by publ",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-293ae6473a3d337dfd",
+          "title": "Mint Noir SaaS Site",
+          "url": "https://skillry.dev/skills/bs-mint-noir-saas-site",
+          "summary": "Build a dark product marketing website for an AI or SaaS tool, with near-black graphite surfaces, a single mint accent and italic serif highlight words inside bold headlines. You get five connected pages — Product, Pricing, Resources, Events and Changelog — each with working toggles, filters, search, countdowns and forms. Ideal for software teams launching an app who want a calm, premium site that",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-8786e47dc7dadb06f4",
+          "title": "Molten Glass Landing",
+          "url": "https://skillry.dev/skills/bs-molten-glass-landing",
+          "summary": "Build a studio website with a first screen that moves: live fluted glass where hot orange light presses in from the edges behind a calm, bottom-pinned statement headline. Pill navigation, numbered sections, selected work with case-study pages, services, engagements with a currency switch, testimonials, team, journal articles, FAQ and a validated project brief lead to one near-black footer with a g",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1249,7 +1037,208 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-648fe0378d9f2d2110",
+          "title": "Nerdwriter1 Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-nerdwriter1-style-thumbnail",
+          "summary": "Design poetic, gallery-grade 16:9 Nerdwriter1-style video-essay thumbnails blending classical fine-art brushwork, archival cinema stills, or historical woodblock portraits with refined literary serif and vintage poster typography. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow inspired by public N",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-4712ef76c92d4a3c73",
+          "title": "Notion Style Localize Video",
+          "url": "https://skillry.dev/skills/bs-notion-style-localize-video",
+          "summary": "Turn a website into a short Notion style video that announces it now speaks many languages. The product name stays put while each language name rolls into place in its own script, above a row of hand-drawn black-and-white avatars of people from around the world and colored badges for your products. Give the site and its languages, or just the site and the Skill finds the languages itself; delivers",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-820cddb7f00bb31e5d",
+          "title": "One Queue",
+          "url": "https://skillry.dev/skills/bs-motion-grid-repair-order-cards",
+          "summary": "Four service requests from email, a call, a web form and the front desk land one by one as the camera pulls back, then the row sorts itself by urgency under a headline. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-fa828df18beadab52d",
+          "title": "Page vs Audit Split",
+          "url": "https://skillry.dev/skills/bs-motion-page-vs-audit-split",
+          "summary": "A web page on one side and a short audit list on the other, checked item by item. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "topic-repo-ajaytripathii--axkart-ecommerce-website",
+          "title": "ajayTripathii/axkart-ecommerce-website",
+          "url": "https://github.com/ajayTripathii/axkart-ecommerce-website",
+          "summary": "A modern and responsive e-commerce website featuring an enhanced UI, interactive animations, product browsing, dynamic filters, and a seamless shopping experience.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T13:15:46Z",
+          "checked_at": "2026-12-18T13:15:51Z"
+        },
+        {
+          "id": "topic-repo-8bsite--streetwear-brand-website-template",
+          "title": "8bsite/streetwear-brand-website-template",
+          "url": "https://github.com/8bsite/streetwear-brand-website-template",
+          "summary": "Free HTML streetwear website template with scroll animations and no libraries (GSAP build included), for clothing brands, print studios and merch labels. Marker doodles on stickers and tape, a pinned sideways strip. One HTML file, MIT, with AGENTS.md for Claude Code, Codex, Cursor and Grok Build. By 8B.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T13:15:41Z",
+          "checked_at": "2026-12-18T13:15:51Z"
+        },
+        {
+          "id": "topic-repo-8bsite--language-school-website-template",
+          "title": "8bsite/language-school-website-template",
+          "url": "https://github.com/8bsite/language-school-website-template",
+          "summary": "Free HTML language school website template with scroll animations and no libraries (GSAP build included), for a language school, tutor or evening class provider. White ground, bold extended headings and playful colour shapes. One HTML file, MIT, with AGENTS.md for Claude Code, Codex, Cursor and Grok Build. By 8B.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T13:15:16Z",
+          "checked_at": "2026-12-18T13:15:51Z"
+        },
+        {
+          "id": "topic-repo-dawoodnadeem572--dawood-nadeem-portfolio",
+          "title": "dawoodNadeem572/DAWOOD-NADEEM-PORTFOLIO",
+          "url": "https://github.com/dawoodNadeem572/DAWOOD-NADEEM-PORTFOLIO",
+          "summary": "A modern, responsive personal portfolio showcasing frontend development skills, creative projects, and web design with smooth animations.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T13:15:00Z",
+          "checked_at": "2026-12-18T13:15:51Z"
+        },
+        {
+          "id": "topic-repo-8bsite--perfumery-website-template",
+          "title": "8bsite/perfumery-website-template",
+          "url": "https://github.com/8bsite/perfumery-website-template",
+          "summary": "Free HTML perfumery website template with scroll animations and no libraries (GSAP build included), for independent perfumers, fragrance studios and scent shops that sell by appointment. Near-black ground, warm cream type and amber accents. One HTML file, MIT, with AGENTS.md for Claude Code, Codex, Cursor and Grok Build. By 8B.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "MIT",
+          "published_at": "2026-12-18T13:14:41Z",
+          "checked_at": "2026-12-18T13:15:51Z"
+        }
+      ],
+      "health": {
+        "rss": {
+          "status": "ok",
+          "count": 20
+        },
+        "github": {
+          "status": "ok",
+          "count": 5,
+          "note": "Первая страница, публичные метаданные; не аудит кода"
+        },
+        "gemini": {
+          "status": "not_requested"
+        },
+        "x": {
+          "status": "not_requested"
+        },
+        "reddit": {
+          "status": "not_requested"
+        }
+      },
+      "ai_selected_ids": [],
+      "checked_at": "2026-12-18T13:15:51Z",
+      "last_attempt_at": "2026-12-18T13:15:53Z"
+    },
+    {
+      "id": "blender",
+      "title": "Blender / 3D",
+      "query": "blender animation",
+      "web_query": "Blender motion design",
+      "items": [
+        {
+          "id": "df49fb3748e42b1492",
+          "title": "Blender52 is BACK in 2027",
+          "url": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+          "summary": "Blender52 is back in 2027, with a new look, a new website and 52 weekly prompts to keep you inspired. Source",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T12:00:00Z",
+          "checked_at": "2026-12-18T13:15:23Z"
+        },
+        {
+          "id": "b99b5ab09902e4cb28",
+          "title": "Blender Jobs for December 18, 2026",
+          "url": "https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026/",
+          "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Principal / Senior Environment Artist (Unannounced AAA Title | Remote) Europe For more jobs, look here. Source",
+          "kind": "topic_rss",
+          "source_name": "BlenderNation",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T10:15:00Z",
+          "checked_at": "2026-12-18T13:15:23Z"
+        },
+        {
+          "id": "skill-77b41deaedae2bff10",
+          "title": "Box Buddy",
+          "url": "https://skillry.dev/skills/bs-motion-ui-hand-drawn-box",
+          "summary": "A box character walks across an animation preview, blinks and grins, then the camera dives into its eye and opens onto a city scene in a rounded window. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-5f72c1789a3d1cc809",
+          "title": "GPT-6.3-Astra + Blender Motion Recast",
+          "url": "https://skillry.dev/skills/bs-video-recast",
+          "summary": "Step into a reference video with your own photo or an original character. Choose between recasting the whole scene in a new setting from a faceless motion guide, or swapping only the lead while keeping the original background, partners and props intact",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-c0811458cd025ab206",
+          "title": "iPhone Duo Mockup",
+          "url": "https://skillry.dev/skills/bs-iphone-duo-mockup",
+          "summary": "Put your app, site or video on a real 3D iPhone Duo foldable that folds and unfolds in the browser. Your agent fills the big inner screen and the small cover screen with your images or videos, sets the angle, frame and background, and exports a transparent PNG or a 60 fps MP4 of the fold animation in 1080p, 2K or 4K. You also get the complete HTML source of the mockup studio to turn into your own",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-76e0ac66252b412a3a",
+          "title": "Nano Banana 3 Sprite-to-Playable 2D Game",
+          "url": "https://skillry.dev/skills/bs-nb3-sprite-playable-game",
+          "summary": "Turn a single hero concept or artwork into a complete playable 2D HTML5 side-scrolling platformer using Nano Banana 3 native 4-channel RGBA sprite sheets, transparent prop sheets, and multi-plane parallax background layers. Automatically cleans alpha<16 edges, slices animation frames, and packages a 60fps playable game with controls, collectibles, obstacles, and score HUD.",
+          "kind": "topic_rss",
+          "source_name": "Skillry",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1260,7 +1249,7 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1271,7 +1260,18 @@
           "kind": "topic_rss",
           "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:12Z",
+          "published_at": "2026-12-18T05:51:47Z",
+          "checked_at": null
+        },
+        {
+          "id": "skill-81dca9cf693d7864bd",
+          "title": "Skill: motion-dev-animations-skill",
+          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
+          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "kind": "topic_rss",
+          "source_name": "Oneshotted",
+          "basis": "rss_excerpt",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
@@ -1283,7 +1283,7 @@
           "source_name": "BlenderNation",
           "basis": "rss_excerpt",
           "published_at": "2026-12-17T20:00:00Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "9bd2e32c1f562510c6",
@@ -1294,7 +1294,7 @@
           "source_name": "BlenderNation",
           "basis": "rss_excerpt",
           "published_at": "2026-12-17T12:00:00Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "1e883a0d84d4cd4503",
@@ -1305,29 +1305,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-12-17T10:55:41Z",
-          "checked_at": "2026-12-18T05:50:02Z"
-        },
-        {
-          "id": "fe9bc186c4bbc08337",
-          "title": "Superhive and CG Cookie Launch Gift Cards for Blender Artists",
-          "url": "https://www.blendernation.com/2026/12/16/superhive-and-cg-cookie-launch-gift-cards-for-blender-artists/",
-          "summary": "Autotroph, the team behind Superhive and CG Cookie, has launched two new ways to give Blender artists tools and training this holiday season. Source",
-          "kind": "topic_rss",
-          "source_name": "BlenderNation",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-16T21:20:09Z",
-          "checked_at": "2026-12-18T05:50:02Z"
-        },
-        {
-          "id": "43784029d028037005",
-          "title": "WHIK Studio: a free node-based compositor with a live Blender link and 3D Gaussian Splatting",
-          "url": "https://www.blendernation.com/2026/12/16/whik-studio-a-free-node-based-compositor-with-a-live-blender-link-and-3d-gaussian-splatting/",
-          "summary": "WHIK Studio is a free node-based compositor with a live bridge to Blender: two nodes, BlenderLive and BlenderPasses, pull a running Blender session straight into the comp, so you don't have to export and re-import…",
-          "kind": "topic_rss",
-          "source_name": "BlenderNation",
-          "basis": "rss_excerpt",
-          "published_at": "2026-12-16T16:00:00Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "e4cc21e268351b6673",
@@ -1338,7 +1316,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-18T12:45:12Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "a0856d64957a231e0f",
@@ -1349,7 +1327,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-13T14:07:13Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "095d50b65d0f12d25d",
@@ -1360,7 +1338,7 @@
           "source_name": "Blender Developers",
           "basis": "rss_excerpt",
           "published_at": "2026-11-03T10:37:30Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "de8c72df8d1a2394b1",
@@ -1371,7 +1349,7 @@
           "source_name": "Three.js",
           "basis": "rss_excerpt",
           "published_at": "2026-10-30T08:03:18Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
           "id": "e5b60107e6763277b1",
@@ -1382,67 +1360,67 @@
           "source_name": "Codrops",
           "basis": "rss_excerpt",
           "published_at": "2026-09-12T08:40:31Z",
-          "checked_at": "2026-12-18T05:50:02Z"
+          "checked_at": "2026-12-18T13:15:23Z"
         },
         {
-          "id": "topic-repo-zteriox--mastery",
-          "title": "zteriox/mastery",
-          "url": "https://github.com/zteriox/mastery",
-          "summary": "Animation tools for Roblox rigs, in Blender and Roblox Studio",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "GPL-3.0",
-          "published_at": "2026-12-18T05:08:48Z",
-          "checked_at": "2026-12-18T05:51:04Z"
-        },
-        {
-          "id": "topic-repo-ebgenius--kinema_catalog",
-          "title": "ebgenius/kinema_catalog",
-          "url": "https://github.com/ebgenius/kinema_catalog",
-          "summary": "Catalog of forked ROS 2 robot description packages, improved and made compatible with kinema (Blender add-on for real robotic animations)",
+          "id": "topic-repo-dev-district--awesome-roblox-skills",
+          "title": "dev-district/awesome-roblox-skills",
+          "url": "https://github.com/dev-district/awesome-roblox-skills",
+          "summary": "A curated directory of AI agent skills for Roblox development — Studio, Luau, UI, VFX, Blender, animation, economy and more. Maintained by Dev District.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-12-18T04:56:57Z",
-          "checked_at": "2026-12-18T05:51:04Z"
+          "published_at": "2026-12-18T13:11:09Z",
+          "checked_at": "2026-12-18T13:15:54Z"
         },
         {
-          "id": "topic-repo-sanket-dhone--energy-chain",
-          "title": "sanket-dhone/energy-chain",
-          "url": "https://github.com/sanket-dhone/energy-chain",
-          "summary": "Blender add-on: cable carrier / drag chain with a rolling 180 degree loop, live with animation",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "GPL-3.0",
-          "published_at": "2026-12-18T03:54:00Z",
-          "checked_at": "2026-12-18T05:51:04Z"
-        },
-        {
-          "id": "topic-repo-rukevweobire07--ruke-blender-automation",
-          "title": "rukevweobire07/ruke-blender-automation",
-          "url": "https://github.com/rukevweobire07/ruke-blender-automation",
-          "summary": "Procedural 3D animation with the Blender Python API: reusable scene helpers, Eevee MP4 rendering and a PowerShell render/validate utility.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-18T03:43:49Z",
-          "checked_at": "2026-12-18T05:51:04Z"
-        },
-        {
-          "id": "topic-repo-realdereknee--neoblender",
-          "title": "realDerekNee/neoblender",
-          "url": "https://github.com/realDerekNee/neoblender",
-          "summary": "AI-native, Blender-compatible 3D engine: fast headless modeling, animation and path tracing",
+          "id": "topic-repo-patrrrrrrricia--opengl-mountain-sunset",
+          "title": "patrrrrrrricia/opengl-mountain-sunset",
+          "url": "https://github.com/patrrrrrrricia/opengl-mountain-sunset",
+          "summary": "Interactive 3D Mountain Sunset scene built in C++ and OpenGL (GLFW, GLEW, GLM), featuring custom Blender models, Phong lighting, shadow mapping, animations, and free camera navigation.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-12-18T03:30:12Z",
-          "checked_at": "2026-12-18T05:51:04Z"
+          "published_at": "2026-12-18T12:54:42Z",
+          "checked_at": "2026-12-18T13:15:54Z"
+        },
+        {
+          "id": "topic-repo-cldgayo--clyde-studio",
+          "title": "CLDGayo/Clyde-Studio",
+          "url": "https://github.com/CLDGayo/Clyde-Studio",
+          "summary": "Agent skill for original Roblox-style story Shorts: Three.js animation, Blender photoreal finish",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T12:42:18Z",
+          "checked_at": "2026-12-18T13:15:54Z"
+        },
+        {
+          "id": "topic-repo-collinskib--cow-vs-chicken-roast",
+          "title": "Collinskib/cow-vs-chicken-roast",
+          "url": "https://github.com/Collinskib/cow-vs-chicken-roast",
+          "summary": "Procedural Blender pencil animation: Cow vs Chicken roast battle, rendered on GitHub Actions",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T12:11:16Z",
+          "checked_at": "2026-12-18T13:15:54Z"
+        },
+        {
+          "id": "topic-repo-tot00136--fan-ice-studio",
+          "title": "ToT00136/fan-ice-studio",
+          "url": "https://github.com/ToT00136/fan-ice-studio",
+          "summary": "Blender cel animation / 角色绑定、赛璐璐渲染、场景模型与 MV 制作技能",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T12:00:44Z",
+          "checked_at": "2026-12-18T13:15:54Z"
         }
       ],
       "health": {
@@ -1466,8 +1444,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:51:04Z",
-      "last_attempt_at": "2026-12-18T05:51:06Z"
+      "checked_at": "2026-12-18T13:15:54Z",
+      "last_attempt_at": "2026-12-18T13:15:56Z"
     },
     {
       "id": "comfyui",
@@ -1476,260 +1454,272 @@
       "web_query": "ComfyUI video workflow",
       "items": [
         {
-          "id": "skill-6e18aa23e1f0d14413",
-          "title": "Skill: hyperframes",
-          "url": "https://github.com/heygen-com/hyperframes",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-70a0268e79d18e3cc3",
+          "title": "ASCII Glitch Launch Video",
+          "url": "https://skillry.dev/skills/bs-ascii-glitch-launch-video",
+          "summary": "Make an 18-second ASCII glitch hype film for a launch, product or idea: a year rolls and bends under tracking marks, a sentence types into the real prompt boxes of AI builders, product screenshots sweep past in 3D, a dot-matrix BUT, a glitching eye, X profile cards and launch posts cut fast between glyph-cell light shapes, then an end card with your logo. You give the lines, products and posts; th",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-ef984a9e4c84dd12f2",
-          "title": "Skill: gsap-skills",
-          "url": "https://github.com/greensock/gsap-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-7a251e6af1213c6d58",
+          "title": "Cue Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-cue-style-launch-video",
+          "summary": "Turn a product name or website URL into a Cue style launch video for an AI agent or assistant product: a 60-90 second film with an original mascot crew, kinetic headlines on a dotted canvas, phone and desktop interface moments built as live scenes, an app constellation, a skill-to-agent morph and a One More Thing reveal, all cut to a beat-synced soundtrack. The Skill researches the product in a br",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-0a09b687d088cc7fc7",
-          "title": "Skill: skills",
-          "url": "https://github.com/remotion-dev/skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-609a1cad7750bcf669",
+          "title": "Dots Hype Video",
+          "url": "https://skillry.dev/skills/bs-dots-hype-video",
+          "summary": "Turn a product link into a 60-second hype film that rides the dots always-on agents trend. A person asks their crew of little dot agents for something ambitious and goes to bed while the crew researches, reads replies and uses your product to ship something people share. Live action, product UI and dozens of original dot characters are cut on the beat. Generates stills (GPT Image 2), shots (Seedan",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-1a6fc40b5313375efd",
-          "title": "Skill: motion-design-skill",
-          "url": "https://github.com/LottieFiles/motion-design-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-36d81f5712793c9bdf",
+          "title": "Dots Style Promo Video",
+          "url": "https://skillry.dev/skills/bs-dot-promo-video",
+          "summary": "Turn your AI agent's character image and brand name into a 40-60 second Dots style promo film. Your agent lives on the screens of an ordinary day, from the kitchen and the commute to work and home, and handles each moment in a smart way. Seedance generates the cinematic live action from your character image, every cut lands on a beat-synced soundtrack and the film ends on your brand name. Nothing",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-7c5122b5e0dde22967",
-          "title": "Skill: animate",
-          "url": "https://github.com/cth9191/animate",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-b8697455c9ef3502a9",
+          "title": "Dual Window Interview Stage",
+          "url": "https://skillry.dev/skills/bs-motion-dual-rounded-pip-stage",
+          "summary": "Host and guest in two rounded video windows while the guest's name plate wipes in, for remote interviews. Renders as an editable HyperFrames project across 16 visual styles (defaulting to Black Grid White) and 4 aspect ratios (16:9, 9:16, 4:3, 3:4) with up to 4K local MP4 output.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-c7818f3761053cc84d",
-          "title": "Skill: claude-remotion-skill",
-          "url": "https://github.com/haidrrrry/claude-remotion-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-7c82ab887b0d4eaf4f",
+          "title": "Fable 5.2 Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-fable5-2-style-launch-video",
+          "summary": "Turn a product name and logo into a Fable 5.2 style launch video: a 12-20 second teaser where one curved horizon stays fixed through every hard cut while the world around it changes scale, from an ocean at dusk to a planet's limb, a microscope slide and a plotted line, and a small traveller walks across it from edge to edge. It ends back on the first horizon with your product name, then your logo.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-c79d844cf58a113726",
-          "title": "Skill: motion-graphics",
-          "url": "https://github.com/Barty-Bart/motion-graphics",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-a0e6d76b5f504268cd",
+          "title": "Foldable Phone App Promo Film",
+          "url": "https://skillry.dev/skills/bs-app-duo-film",
+          "summary": "Produces a product-specific promo video for a foldable phone app, built around an articulated 3D device with progressive panel focus and two-device handoffs. You receive four finished MP4s that share the same picture but use different soundtracks, plus a comparison page that switches music in sync and downloads the chosen film.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-e766de53aa63e736f9",
-          "title": "Skill: motion-video-kit",
-          "url": "https://github.com/echris6/motion-video-kit",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-5f72c1789a3d1cc809",
+          "title": "GPT-6.3-Astra + Blender Motion Recast",
+          "url": "https://skillry.dev/skills/bs-video-recast",
+          "summary": "Step into a reference video with your own photo or an original character. Choose between recasting the whole scene in a new setting from a faceless motion guide, or swapping only the lead while keeping the original background, partners and props intact",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f5272bdeeafca6411a",
-          "title": "Skill: claude-motion",
-          "url": "https://github.com/whaleyxbt/claude-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-c0811458cd025ab206",
+          "title": "iPhone Duo Mockup",
+          "url": "https://skillry.dev/skills/bs-iphone-duo-mockup",
+          "summary": "Put your app, site or video on a real 3D iPhone Duo foldable that folds and unfolds in the browser. Your agent fills the big inner screen and the small cover screen with your images or videos, sets the angle, frame and background, and exports a transparent PNG or a 60 fps MP4 of the fold animation in 1080p, 2K or 4K. You also get the complete HTML source of the mockup studio to turn into your own",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-78a9a0ffc799cdf34b",
-          "title": "Skill: motion-graphics-skills",
-          "url": "https://github.com/charlie947/motion-graphics-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-94e2933c54ef79b3c1",
+          "title": "Linear Agent Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-linear-agent-style-launch-video",
+          "summary": "Turn a website link or product material into a Linear Agent style launch video: a short (25-40s), dark, cinematic film that glides in steep perspective over your product's real surfaces—its own app or Claude Code and Codex terminals—types a command key by key, shows the real result, and closes on a glowing wordmark. Optional music uses Skillry credits, your own FAL or ElevenLabs key, or a track yo",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f901031b7aee195173",
-          "title": "Skill: guizang-product-video-skill",
-          "url": "https://github.com/op7418/guizang-product-video-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-58b6d2add7c6f39dbb",
+          "title": "Manus 2.0 Style Launch Video",
+          "url": "https://skillry.dev/skills/bs-manus2-0-style-launch-video",
+          "summary": "Turn a product name or website URL into a Manus 2.0 style launch video: a 75-120 second film with kinetic type on a porcelain canvas, New-word slot dividers, the product's real interface with camera push-ins, glass cards on landscape plates and a One More Thing reveal, all cut to a beat-synced soundtrack. The Skill researches the site in a browser, writes a storyboard from the product's own facts",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-32c8e7b924dad673c2",
-          "title": "Skill: claude-motion-design",
-          "url": "https://github.com/howseen-ai/claude-motion-design",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-e394c3b2d439712ad8",
+          "title": "Match Cut — Cinematic Product Launch Videos",
+          "url": "https://skillry.dev/skills/bs-match-cut-launch",
+          "summary": "A book opens into a foldable phone. A clock face becomes a calendar. Turn your clips and screenshots into a minimalist launch video that shows what your product does, even on mute.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-543eb78add492e9487",
-          "title": "Skill: awesome-ai-motion",
-          "url": "https://github.com/guanmo-ai/awesome-ai-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-8c7011fc35ef58cee3",
+          "title": "MattVidPro AI Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-mattvidpro-ai-style-thumbnail",
+          "summary": "Create energetic 16:9 MattVidPro AI-style AI visual-demo and benchmark thumbnails pairing full-bleed 3D/game/video renders or crisp side-by-side comparisons, bold yellow-white top banners, price tags, and an expressive creator cutout. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow inspired by publ",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f1afdbde596c4e5385",
-          "title": "Skill: video-production-skills",
-          "url": "https://github.com/Pluviobyte/video-production-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-5719e3e31aeb4a09b2",
+          "title": "Nano Banana 3 Layered 2.5D Parallax Reel",
+          "url": "https://skillry.dev/skills/bs-layered-parallax-reel",
+          "summary": "Turn any single illustration, poster, or photograph into an 8s, 12s, or 15s 1080p 2.5D parallax short video—plus every separated transparent PNG layer and clean background plate. Uses a clear two-step workflow: automatic layer decomposition first so you can inspect every isolated element, then customizable camera-driven 2.5D composition with depth drift, atmospheric particles, and optional sound d",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-67a309e65af7df97e3",
-          "title": "Skill: product-launch-motion",
-          "url": "https://github.com/AbubakrChan/product-launch-motion",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-648fe0378d9f2d2110",
+          "title": "Nerdwriter1 Style YouTube Thumbnail",
+          "url": "https://skillry.dev/skills/bs-nerdwriter1-style-thumbnail",
+          "summary": "Design poetic, gallery-grade 16:9 Nerdwriter1-style video-essay thumbnails blending classical fine-art brushwork, archival cinema stills, or historical woodblock portraits with refined literary serif and vintage poster typography. Pick from five layouts and four lighting skins, confirm a five-line brief, and generate a timestamp-safe 16:9 WebP cover. Independent style workflow inspired by public N",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-78a9052206ec58b9dd",
-          "title": "Skill: video-demo",
-          "url": "https://github.com/nilbuild/video-demo",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-4712ef76c92d4a3c73",
+          "title": "Notion Style Localize Video",
+          "url": "https://skillry.dev/skills/bs-notion-style-localize-video",
+          "summary": "Turn a website into a short Notion style video that announces it now speaks many languages. The product name stays put while each language name rolls into place in its own script, above a row of hand-drawn black-and-white avatars of people from around the world and colored badges for your products. Give the site and its languages, or just the site and the Skill finds the languages itself; delivers",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-8f1fd90145fcc1a5e5",
-          "title": "Skill: awesome-motion-design-agent-skills",
-          "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-cc5ab6d7c00fb146d6",
+          "title": "Paper Cutout Story Video",
+          "url": "https://skillry.dev/skills/bs-paper-cutout-story-video",
+          "summary": "Turn any story, lesson or brand message into a paper-cutout storybook video with soft clay-and-felt pieces, layered green hills, a warm sun and props that pop, grow and slide into place like a child's collage. Give it your own topic, script or notes; it plans the scenes, builds the props around your subject and adds an optional music bed. You get an MP4 in 1080p, 2K or 4K plus an editable film you",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-f935ce5ab6bcb2dd2d",
-          "title": "Skill: motion-design-skills",
-          "url": "https://github.com/iart-ai/motion-design-skills",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-e97d73663d01289fce",
+          "title": "Pixel Promo Video",
+          "url": "https://skillry.dev/skills/bs-hyperframes-pixel-promo",
+          "summary": "Turns a product link, a short description, a product idea or a small story into a 20–45 second pixel-art promo video whose scenes are designed around that product, with typewriter captions, music and sound effects. Pick a dark night look, strict black-and-white, or a bright block-world palette, and get a finished MP4 plus an editable project you can re-cut.",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-81dca9cf693d7864bd",
-          "title": "Skill: motion-dev-animations-skill",
-          "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-0367b6da318c7cdb08",
+          "title": "Plush Crew Launch Video",
+          "url": "https://skillry.dev/skills/bs-plush-crew-launch-video",
+          "summary": "Turn any product link into a 40-second launch film where five cute characters, in the style you pick (geometric bots, expressive shapes or felt plush), build your product's promo live in a playful team editor: chat, cursors, a beat-synced timeline and a preview that plays your logo, real screenshots, key features and URL. The Skill reads the site, checks every claim against it, matches the crew's",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "skill-19a564642e7051ac1f",
-          "title": "Skill: hyperframes-motion-reel-skill",
-          "url": "https://github.com/Sunwood-ai-labs/hyperframes-motion-reel-skill",
-          "summary": "Agent skill для motion / video (из oneshotted.io)",
+          "id": "skill-99f05c23f0fbae1143",
+          "title": "Product Redesign Launch Video",
+          "url": "https://skillry.dev/skills/bs-product-redesign-launch-video",
+          "summary": "Turn a screenshot of your new design into a 20-30 second redesign launch film. The camera closes in on each change and that exact spot blends from the old design into the new one with a soft gradient or a before/after slider, then the whole window switches and the new name is typed, all cut to an upbeat soundtrack. No old screenshot? The agent derives one from the new design; you get an editable p",
           "kind": "topic_rss",
-          "source_name": "Oneshotted",
+          "source_name": "Skillry",
           "basis": "rss_excerpt",
-          "published_at": "2026-12-17T22:27:13Z",
+          "published_at": "2026-12-18T05:51:47Z",
           "checked_at": null
         },
         {
-          "id": "topic-repo-vincentaz--prompt-maker",
-          "title": "VincentAZ/prompt-maker",
-          "url": "https://github.com/VincentAZ/prompt-maker",
-          "summary": "Make pictures and videos on your own computer by saying what you want. Twelve cinematic models, the same person across shots, voices. Free. Runs with LM Studio and ComfyUI.",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "MIT",
-          "published_at": "2026-12-18T05:37:15Z",
-          "checked_at": "2026-12-18T05:51:07Z"
-        },
-        {
-          "id": "topic-repo-tigerson419-pixel--free-ai-video",
-          "title": "tigerson419-pixel/free-ai-video",
-          "url": "https://github.com/tigerson419-pixel/free-ai-video",
-          "summary": "無料公開の動画生成AIフロントエンド。各利用者のPC上のComfyUIで動画を生成します。",
+          "id": "topic-repo-haluu07--vps-shorts-factory",
+          "title": "haluu07/vps-shorts-factory",
+          "url": "https://github.com/haluu07/vps-shorts-factory",
+          "summary": "Zero-API VPS batch YouTube Shorts 9:16 video factory (VieNeu-TTS + WanGP/ComfyUI + DepthFlow)",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": null,
-          "published_at": "2026-12-18T05:28:51Z",
-          "checked_at": "2026-12-18T05:51:07Z"
+          "published_at": "2026-12-18T13:14:56Z",
+          "checked_at": "2026-12-18T13:15:56Z"
         },
         {
-          "id": "topic-repo-chrischen667788--wind-comic",
-          "title": "ChrisChen667788/wind-comic",
-          "url": "https://github.com/ChrisChen667788/wind-comic",
-          "summary": "Multi-agent AI pipeline that turns one line of text into a finished short-form drama: script, cinematic storyboards, character-consistent video. Provider-agnostic (OpenAI/Claude, MJ, Minimax, Veo/Sora, fal, ComfyUI). MIT.",
+          "id": "topic-repo-lishu-technologies--warpbit",
+          "title": "Lishu-Technologies/WarpBit",
+          "url": "https://github.com/Lishu-Technologies/WarpBit",
+          "summary": "Data-free 1.25–4.125-bit CUDA/ROCm kernels for LLMs, MoEs & video DiTs — vLLM, Diffusers, ComfyUI",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": "AGPL-3.0",
+          "published_at": "2026-12-18T12:38:29Z",
+          "checked_at": "2026-12-18T13:15:56Z"
+        },
+        {
+          "id": "topic-repo-koala-penguin--videofactory",
+          "title": "koala-penguin/VideoFactory",
+          "url": "https://github.com/koala-penguin/VideoFactory",
+          "summary": "Text prompt in, finished 1080p video out. Multi-backend AI video pipeline (CLI/MCP/Studio) with automatic character consistency, 48 kHz audio & ComfyUI fallback.",
           "kind": "topic_repository",
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "MIT",
-          "published_at": "2026-12-18T05:29:50Z",
-          "checked_at": "2026-12-18T05:51:07Z"
+          "published_at": "2026-12-18T13:11:16Z",
+          "checked_at": "2026-12-18T13:15:56Z"
+        },
+        {
+          "id": "topic-repo-hentrax--instaflow",
+          "title": "Hentrax/instaflow",
+          "url": "https://github.com/Hentrax/instaflow",
+          "summary": "Automated Instagram & Facebook content pipeline — LLM-generated stories, ComfyUI images/videos, carousel & reel rendering, multi-account scheduling and publishing.",
+          "kind": "topic_repository",
+          "source_name": "GitHub · публичные метаданные",
+          "basis": "metadata_only",
+          "license": null,
+          "published_at": "2026-12-18T12:23:04Z",
+          "checked_at": "2026-12-18T13:15:56Z"
         },
         {
           "id": "topic-repo-bubuqian--bubu-ai-avatar",
@@ -1740,20 +1730,8 @@
           "source_name": "GitHub · публичные метаданные",
           "basis": "metadata_only",
           "license": "NOASSERTION",
-          "published_at": "2026-12-18T05:22:32Z",
-          "checked_at": "2026-12-18T05:51:07Z"
-        },
-        {
-          "id": "topic-repo-alndaly--mosael",
-          "title": "Alndaly/Mosael",
-          "url": "https://github.com/Alndaly/Mosael",
-          "summary": "Local-first desktop AI video studio for macOS & Windows: generate with your own API keys (Seedance, Kling, Veo, Wan) or ComfyUI, edit on a timeline, clone voices, dub & lip-sync, make talking-photo videos, automate product promos and shorts. 本地优先的 AI 视频创作软件。",
-          "kind": "topic_repository",
-          "source_name": "GitHub · публичные метаданные",
-          "basis": "metadata_only",
-          "license": "NOASSERTION",
-          "published_at": "2026-12-18T05:50:24Z",
-          "checked_at": "2026-12-18T05:51:07Z"
+          "published_at": "2026-12-18T12:18:15Z",
+          "checked_at": "2026-12-18T13:15:56Z"
         }
       ],
       "health": {
@@ -1777,8 +1755,8 @@
         }
       },
       "ai_selected_ids": [],
-      "checked_at": "2026-12-18T05:51:07Z",
-      "last_attempt_at": "2026-12-18T05:51:09Z"
+      "checked_at": "2026-12-18T13:15:56Z",
+      "last_attempt_at": "2026-12-18T13:15:58Z"
     }
   ]
 }
