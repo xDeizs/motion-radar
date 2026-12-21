@@ -29934,7 +29934,7 @@
   },
   "signals": {
     "schema_version": 1,
-    "generated_at": "2026-12-20T21:55:41Z",
+    "generated_at": "2026-12-21T00:17:59Z",
     "mode": "public_metadata_only",
     "schedule_minutes": 30,
     "sources": [
@@ -29972,9 +29972,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "63b934b73c2d",
-        "last_attempt": "2026-12-20T21:55:41Z",
-        "last_success": "2026-12-20T21:55:41Z",
-        "next_check": "2026-12-20T22:25:41+00:00"
+        "last_attempt": "2026-12-21T00:17:59Z",
+        "last_success": "2026-12-21T00:17:59Z",
+        "next_check": "2026-12-21T00:47:59+00:00"
       },
       {
         "id": "louise",
@@ -30174,7 +30174,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-16T13:49:12Z",
         "seen_at": "2026-12-16T16:55:09Z",
-        "checked_at": "2026-12-20T21:55:41Z",
+        "checked_at": "2026-12-21T00:17:59Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30195,7 +30195,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-03T12:04:33Z",
         "seen_at": "2026-12-03T13:43:02Z",
-        "checked_at": "2026-12-20T21:55:41Z",
+        "checked_at": "2026-12-21T00:17:59Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30216,7 +30216,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-25T12:00:14Z",
         "seen_at": "2026-11-25T14:50:42Z",
-        "checked_at": "2026-12-20T21:55:41Z",
+        "checked_at": "2026-12-21T00:17:59Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30237,7 +30237,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-12T13:09:49Z",
         "seen_at": "2026-11-12T18:31:10Z",
-        "checked_at": "2026-12-20T21:55:41Z",
+        "checked_at": "2026-12-21T00:17:59Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30258,7 +30258,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-11T10:09:08Z",
         "seen_at": "2026-11-11T13:59:56Z",
-        "checked_at": "2026-12-20T21:55:41Z",
+        "checked_at": "2026-12-21T00:17:59Z",
         "tags": [
           "Новый сигнал",
           "youtube"
