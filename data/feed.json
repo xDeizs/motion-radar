@@ -30062,7 +30062,7 @@
   },
   "signals": {
     "schema_version": 1,
-    "generated_at": "2026-12-24T11:15:59Z",
+    "generated_at": "2026-12-24T17:53:31Z",
     "mode": "public_metadata_only",
     "schedule_minutes": 30,
     "sources": [
@@ -30074,9 +30074,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "040b1222912c",
-        "last_attempt": "2026-12-24T11:15:59Z",
-        "last_success": "2026-12-24T11:15:59Z",
-        "next_check": "2026-12-24T11:45:59+00:00"
+        "last_attempt": "2026-12-24T17:53:31Z",
+        "last_success": "2026-12-24T17:53:31Z",
+        "next_check": "2026-12-24T18:23:31+00:00"
       },
       {
         "id": "hyperframes",
@@ -30086,9 +30086,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "b02bec891cfe",
-        "last_attempt": "2026-12-24T11:15:59Z",
-        "last_success": "2026-12-24T11:15:59Z",
-        "next_check": "2026-12-24T11:45:59+00:00"
+        "last_attempt": "2026-12-24T17:53:31Z",
+        "last_success": "2026-12-24T17:53:31Z",
+        "next_check": "2026-12-24T18:23:31+00:00"
       },
       {
         "id": "pouya",
@@ -30098,9 +30098,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "63b934b73c2d",
-        "last_attempt": "2026-12-24T11:15:59Z",
-        "last_success": "2026-12-24T11:15:59Z",
-        "next_check": "2026-12-24T11:45:59+00:00"
+        "last_attempt": "2026-12-24T17:53:31Z",
+        "last_success": "2026-12-24T17:53:31Z",
+        "next_check": "2026-12-24T18:23:31+00:00"
       },
       {
         "id": "louise",
@@ -30110,10 +30110,10 @@
         "status": "error",
         "count": 1,
         "config_signature": "f1f189758c10",
-        "last_attempt": "2026-12-24T11:15:59Z",
+        "last_attempt": "2026-12-24T17:53:31Z",
         "error": "http_403",
         "last_success": "2026-12-24T06:40:15Z",
-        "next_check": "2026-12-24T17:15:59+00:00"
+        "next_check": "2026-12-24T23:53:31+00:00"
       },
       {
         "id": "x-movez",
@@ -30178,6 +30178,27 @@
     ],
     "items": [
       {
+        "id": "signal-c73ffa66b2208b6dd1",
+        "title": "v0.10.69",
+        "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.69",
+        "summary": "Новый релиз открытого проекта. Release notes ещё не разобраны.",
+        "source_name": "HyperFrames · релизы",
+        "source_id": "watch-hyperframes",
+        "watch_id": "hyperframes",
+        "platform": "github",
+        "kind": "watch_signal",
+        "basis": "metadata_only",
+        "published_at": "2026-12-24T16:19:02Z",
+        "seen_at": "2026-12-24T17:53:31Z",
+        "checked_at": "2026-12-24T17:53:31Z",
+        "tags": [
+          "Новый сигнал",
+          "github"
+        ],
+        "link_status": "ok",
+        "research_state": "needs_review"
+      },
+      {
         "id": "signal-94bca5e0ae829c883c",
         "title": "v0.10.68",
         "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.68",
@@ -30190,7 +30211,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-24T05:49:24Z",
         "seen_at": "2026-12-24T06:40:15Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30211,7 +30232,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-23T23:56:28Z",
         "seen_at": "2026-12-24T03:37:15Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30232,7 +30253,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-23T18:26:46Z",
         "seen_at": "2026-12-23T23:24:50Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30253,28 +30274,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-23T13:05:46Z",
         "seen_at": "2026-12-23T14:15:49Z",
-        "checked_at": "2026-12-24T11:15:59Z",
-        "tags": [
-          "Новый сигнал",
-          "github"
-        ],
-        "link_status": "ok",
-        "research_state": "needs_review"
-      },
-      {
-        "id": "signal-29cda85de1a9f37758",
-        "title": "v0.10.64",
-        "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.64",
-        "summary": "Новый релиз открытого проекта. Release notes ещё не разобраны.",
-        "source_name": "HyperFrames · релизы",
-        "source_id": "watch-hyperframes",
-        "watch_id": "hyperframes",
-        "platform": "github",
-        "kind": "watch_signal",
-        "basis": "metadata_only",
-        "published_at": "2026-12-23T10:49:20Z",
-        "seen_at": "2026-12-23T14:15:49Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30295,7 +30295,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-16T13:49:12Z",
         "seen_at": "2026-12-16T16:55:09Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30316,7 +30316,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-03T12:04:33Z",
         "seen_at": "2026-12-03T13:43:02Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30337,7 +30337,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-25T12:00:14Z",
         "seen_at": "2026-11-25T14:50:42Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30358,7 +30358,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-12T13:09:49Z",
         "seen_at": "2026-11-12T18:31:10Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30379,7 +30379,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-11T10:09:08Z",
         "seen_at": "2026-11-11T13:59:56Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -30400,7 +30400,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:43:10Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30421,7 +30421,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:43:10Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30442,7 +30442,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:35:59Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30463,7 +30463,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-07T03:22:35Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -30484,7 +30484,7 @@
         "basis": "metadata_only",
         "published_at": "2026-10-09T19:45:22Z",
         "seen_at": "2026-11-02T00:47:43Z",
-        "checked_at": "2026-12-24T11:15:59Z",
+        "checked_at": "2026-12-24T17:53:31Z",
         "tags": [
           "Новый сигнал",
           "github"
