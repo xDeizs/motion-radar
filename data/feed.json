@@ -30189,7 +30189,7 @@
   },
   "signals": {
     "schema_version": 1,
-    "generated_at": "2026-12-25T06:55:25Z",
+    "generated_at": "2026-12-25T10:10:12Z",
     "mode": "public_metadata_only",
     "schedule_minutes": 30,
     "sources": [
@@ -30198,52 +30198,51 @@
         "label": "whaleyxbt · изменения кода",
         "platform": "github",
         "enabled": true,
-        "status": "error",
+        "status": "backoff",
         "count": 5,
         "config_signature": "040b1222912c",
         "last_attempt": "2026-12-25T06:55:25Z",
-        "error": "invalid_response",
         "last_success": "2026-12-25T02:56:12Z",
-        "next_check": "2026-12-25T12:55:25+00:00"
+        "next_check": "2026-12-25T12:55:25+00:00",
+        "error": "invalid_response"
       },
       {
         "id": "hyperframes",
         "label": "HyperFrames · релизы",
         "platform": "github",
         "enabled": true,
-        "status": "error",
+        "status": "backoff",
         "count": 5,
         "config_signature": "b02bec891cfe",
         "last_attempt": "2026-12-25T06:55:25Z",
-        "error": "invalid_response",
         "last_success": "2026-12-25T02:56:12Z",
-        "next_check": "2026-12-25T12:55:25+00:00"
+        "next_check": "2026-12-25T12:55:25+00:00",
+        "error": "invalid_response"
       },
       {
         "id": "pouya",
         "label": "Pouya Eti · новые видео",
         "platform": "youtube",
         "enabled": true,
-        "status": "error",
+        "status": "ok",
         "count": 5,
         "config_signature": "63b934b73c2d",
-        "last_attempt": "2026-12-25T06:55:25Z",
-        "error": "http_503",
-        "last_success": "2026-12-24T22:37:43Z",
-        "next_check": "2026-12-25T07:25:25+00:00"
+        "last_attempt": "2026-12-25T10:10:12Z",
+        "last_success": "2026-12-25T10:10:12Z",
+        "next_check": "2026-12-25T10:40:12+00:00"
       },
       {
         "id": "louise",
         "label": "Louise de Sadeleer · статьи",
         "platform": "rss",
         "enabled": true,
-        "status": "backoff",
+        "status": "error",
         "count": 1,
         "config_signature": "f1f189758c10",
-        "last_attempt": "2026-12-25T02:56:12Z",
+        "last_attempt": "2026-12-25T10:10:12Z",
+        "error": "http_403",
         "last_success": "2026-12-24T06:40:15Z",
-        "next_check": "2026-12-25T08:56:12+00:00",
-        "error": "http_403"
+        "next_check": "2026-12-25T16:10:12+00:00"
       },
       {
         "id": "x-movez",
@@ -30430,14 +30429,13 @@
         "basis": "metadata_only",
         "published_at": "2026-12-16T13:49:12Z",
         "seen_at": "2026-12-16T16:55:09Z",
-        "checked_at": "2026-12-24T22:37:43Z",
+        "checked_at": "2026-12-25T10:10:12Z",
         "tags": [
           "Новый сигнал",
           "youtube"
         ],
         "link_status": "ok",
-        "research_state": "needs_review",
-        "source_stale": true
+        "research_state": "needs_review"
       },
       {
         "id": "signal-cda834a3041d960603",
@@ -30452,14 +30450,13 @@
         "basis": "metadata_only",
         "published_at": "2026-12-03T12:04:33Z",
         "seen_at": "2026-12-03T13:43:02Z",
-        "checked_at": "2026-12-24T22:37:43Z",
+        "checked_at": "2026-12-25T10:10:12Z",
         "tags": [
           "Новый сигнал",
           "youtube"
         ],
         "link_status": "ok",
-        "research_state": "needs_review",
-        "source_stale": true
+        "research_state": "needs_review"
       },
       {
         "id": "signal-973160f6755fc9e94b",
@@ -30474,14 +30471,13 @@
         "basis": "metadata_only",
         "published_at": "2026-11-25T12:00:14Z",
         "seen_at": "2026-11-25T14:50:42Z",
-        "checked_at": "2026-12-24T22:37:43Z",
+        "checked_at": "2026-12-25T10:10:12Z",
         "tags": [
           "Новый сигнал",
           "youtube"
         ],
         "link_status": "ok",
-        "research_state": "needs_review",
-        "source_stale": true
+        "research_state": "needs_review"
       },
       {
         "id": "signal-00b4855a47c96707b4",
@@ -30496,14 +30492,13 @@
         "basis": "metadata_only",
         "published_at": "2026-11-12T13:09:49Z",
         "seen_at": "2026-11-12T18:31:10Z",
-        "checked_at": "2026-12-24T22:37:43Z",
+        "checked_at": "2026-12-25T10:10:12Z",
         "tags": [
           "Новый сигнал",
           "youtube"
         ],
         "link_status": "ok",
-        "research_state": "needs_review",
-        "source_stale": true
+        "research_state": "needs_review"
       },
       {
         "id": "signal-f32e451b5d6e766bc8",
@@ -30518,14 +30513,13 @@
         "basis": "metadata_only",
         "published_at": "2026-11-11T10:09:08Z",
         "seen_at": "2026-11-11T13:59:56Z",
-        "checked_at": "2026-12-24T22:37:43Z",
+        "checked_at": "2026-12-25T10:10:12Z",
         "tags": [
           "Новый сигнал",
           "youtube"
         ],
         "link_status": "ok",
-        "research_state": "needs_review",
-        "source_stale": true
+        "research_state": "needs_review"
       },
       {
         "id": "signal-b85c0be47119652fc1",
@@ -30660,7 +30654,7 @@
         "source_stale": true
       }
     ],
-    "network_calls": 1
+    "network_calls": 2
   },
   "library": {
     "generated_at": "2026-11-03T19:45:42Z",
