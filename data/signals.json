@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T18:57:58Z",
+  "generated_at": "2026-12-25T22:05:51Z",
   "mode": "public_metadata_only",
   "schedule_minutes": 30,
   "sources": [
@@ -38,22 +38,22 @@
       "status": "ok",
       "count": 5,
       "config_signature": "63b934b73c2d",
-      "last_attempt": "2026-12-25T18:57:58Z",
-      "last_success": "2026-12-25T18:57:58Z",
-      "next_check": "2026-12-25T19:27:58+00:00"
+      "last_attempt": "2026-12-25T22:05:51Z",
+      "last_success": "2026-12-25T22:05:51Z",
+      "next_check": "2026-12-25T22:35:51+00:00"
     },
     {
       "id": "louise",
       "label": "Louise de Sadeleer · статьи",
       "platform": "rss",
       "enabled": true,
-      "status": "error",
+      "status": "backoff",
       "count": 1,
       "config_signature": "f1f189758c10",
       "last_attempt": "2026-12-25T18:57:58Z",
-      "error": "http_403",
       "last_success": "2026-12-25T17:19:52Z",
-      "next_check": "2026-12-26T00:57:58+00:00"
+      "next_check": "2026-12-26T00:57:58+00:00",
+      "error": "http_403"
     },
     {
       "id": "x-movez",
@@ -240,7 +240,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-16T13:49:12Z",
       "seen_at": "2026-12-16T16:55:09Z",
-      "checked_at": "2026-12-25T18:57:58Z",
+      "checked_at": "2026-12-25T22:05:51Z",
       "tags": [
         "Новый сигнал",
         "youtube"
@@ -261,7 +261,7 @@
       "basis": "metadata_only",
       "published_at": "2026-12-03T12:04:33Z",
       "seen_at": "2026-12-03T13:43:02Z",
-      "checked_at": "2026-12-25T18:57:58Z",
+      "checked_at": "2026-12-25T22:05:51Z",
       "tags": [
         "Новый сигнал",
         "youtube"
@@ -282,7 +282,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-25T12:00:14Z",
       "seen_at": "2026-11-25T14:50:42Z",
-      "checked_at": "2026-12-25T18:57:58Z",
+      "checked_at": "2026-12-25T22:05:51Z",
       "tags": [
         "Новый сигнал",
         "youtube"
@@ -303,7 +303,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-12T13:09:49Z",
       "seen_at": "2026-11-12T18:31:10Z",
-      "checked_at": "2026-12-25T18:57:58Z",
+      "checked_at": "2026-12-25T22:05:51Z",
       "tags": [
         "Новый сигнал",
         "youtube"
@@ -324,7 +324,7 @@
       "basis": "metadata_only",
       "published_at": "2026-11-11T10:09:08Z",
       "seen_at": "2026-11-11T13:59:56Z",
-      "checked_at": "2026-12-25T18:57:58Z",
+      "checked_at": "2026-12-25T22:05:51Z",
       "tags": [
         "Новый сигнал",
         "youtube"
@@ -465,5 +465,5 @@
       "source_stale": true
     }
   ],
-  "network_calls": 2
+  "network_calls": 1
 }
