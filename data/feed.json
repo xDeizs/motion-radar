@@ -31009,7 +31009,7 @@
   },
   "signals": {
     "schema_version": 1,
-    "generated_at": "2026-12-26T16:07:30Z",
+    "generated_at": "2026-12-26T20:16:34Z",
     "mode": "public_metadata_only",
     "schedule_minutes": 30,
     "sources": [
@@ -31021,9 +31021,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "040b1222912c",
-        "last_attempt": "2026-12-26T16:07:30Z",
-        "last_success": "2026-12-26T16:07:30Z",
-        "next_check": "2026-12-26T16:37:30+00:00"
+        "last_attempt": "2026-12-26T20:16:34Z",
+        "last_success": "2026-12-26T20:16:34Z",
+        "next_check": "2026-12-26T20:46:34+00:00"
       },
       {
         "id": "hyperframes",
@@ -31033,9 +31033,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "b02bec891cfe",
-        "last_attempt": "2026-12-26T16:07:30Z",
-        "last_success": "2026-12-26T16:07:30Z",
-        "next_check": "2026-12-26T16:37:30+00:00"
+        "last_attempt": "2026-12-26T20:16:34Z",
+        "last_success": "2026-12-26T20:16:34Z",
+        "next_check": "2026-12-26T20:46:34+00:00"
       },
       {
         "id": "pouya",
@@ -31045,22 +31045,22 @@
         "status": "ok",
         "count": 5,
         "config_signature": "63b934b73c2d",
-        "last_attempt": "2026-12-26T16:07:30Z",
-        "last_success": "2026-12-26T16:07:30Z",
-        "next_check": "2026-12-26T16:37:30+00:00"
+        "last_attempt": "2026-12-26T20:16:34Z",
+        "last_success": "2026-12-26T20:16:34Z",
+        "next_check": "2026-12-26T20:46:34+00:00"
       },
       {
         "id": "louise",
         "label": "Louise de Sadeleer · статьи",
         "platform": "rss",
         "enabled": true,
-        "status": "error",
+        "status": "backoff",
         "count": 1,
         "config_signature": "f1f189758c10",
         "last_attempt": "2026-12-26T16:07:30Z",
-        "error": "http_403",
         "last_success": "2026-12-25T17:19:52Z",
-        "next_check": "2026-12-26T22:07:30+00:00"
+        "next_check": "2026-12-26T22:07:30+00:00",
+        "error": "http_403"
       },
       {
         "id": "x-movez",
@@ -31137,7 +31137,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-26T11:49:45Z",
         "seen_at": "2026-12-26T16:07:30Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31158,7 +31158,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-26T05:30:43Z",
         "seen_at": "2026-12-26T06:34:02Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31179,7 +31179,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-26T01:09:02Z",
         "seen_at": "2026-12-26T02:32:41Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31200,7 +31200,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-25T15:32:59Z",
         "seen_at": "2026-12-26T02:32:41Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31221,7 +31221,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-25T09:37:59Z",
         "seen_at": "2026-12-26T02:32:41Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31242,7 +31242,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-16T13:49:12Z",
         "seen_at": "2026-12-16T16:55:09Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31263,7 +31263,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-03T12:04:33Z",
         "seen_at": "2026-12-03T13:43:02Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31284,7 +31284,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-25T12:00:14Z",
         "seen_at": "2026-11-25T14:50:42Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31305,7 +31305,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-12T13:09:49Z",
         "seen_at": "2026-11-12T18:31:10Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31326,7 +31326,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-11T10:09:08Z",
         "seen_at": "2026-11-11T13:59:56Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31347,7 +31347,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:43:10Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31368,7 +31368,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:43:10Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31389,7 +31389,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-08T05:35:59Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31410,7 +31410,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-07T03:22:35Z",
         "seen_at": "2026-11-08T06:39:34Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31431,7 +31431,7 @@
         "basis": "metadata_only",
         "published_at": "2026-10-09T19:45:22Z",
         "seen_at": "2026-11-02T00:47:43Z",
-        "checked_at": "2026-12-26T16:07:30Z",
+        "checked_at": "2026-12-26T20:16:34Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31462,7 +31462,7 @@
         "source_stale": true
       }
     ],
-    "network_calls": 4
+    "network_calls": 3
   },
   "library": {
     "generated_at": "2026-11-03T19:45:42Z",
