@@ -31113,7 +31113,7 @@
   },
   "signals": {
     "schema_version": 1,
-    "generated_at": "2026-12-27T22:38:55Z",
+    "generated_at": "2026-12-28T02:18:01Z",
     "mode": "public_metadata_only",
     "schedule_minutes": 30,
     "sources": [
@@ -31125,10 +31125,10 @@
         "status": "error",
         "count": 5,
         "config_signature": "040b1222912c",
-        "last_attempt": "2026-12-27T22:38:55Z",
+        "last_attempt": "2026-12-28T02:18:01Z",
         "error": "http_301",
         "last_success": "2026-12-27T22:04:49Z",
-        "next_check": "2026-12-27T23:08:55+00:00"
+        "next_check": "2026-12-28T02:48:01+00:00"
       },
       {
         "id": "hyperframes",
@@ -31138,9 +31138,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "b02bec891cfe",
-        "last_attempt": "2026-12-27T22:38:55Z",
-        "last_success": "2026-12-27T22:38:55Z",
-        "next_check": "2026-12-27T23:08:55+00:00"
+        "last_attempt": "2026-12-28T02:18:01Z",
+        "last_success": "2026-12-28T02:18:01Z",
+        "next_check": "2026-12-28T02:48:01+00:00"
       },
       {
         "id": "pouya",
@@ -31150,9 +31150,9 @@
         "status": "ok",
         "count": 5,
         "config_signature": "63b934b73c2d",
-        "last_attempt": "2026-12-27T22:38:55Z",
-        "last_success": "2026-12-27T22:38:55Z",
-        "next_check": "2026-12-27T23:08:55+00:00"
+        "last_attempt": "2026-12-28T02:18:01Z",
+        "last_success": "2026-12-28T02:18:01Z",
+        "next_check": "2026-12-28T02:48:01+00:00"
       },
       {
         "id": "louise",
@@ -31242,7 +31242,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-27T14:51:15Z",
         "seen_at": "2026-12-27T17:58:26Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31263,7 +31263,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-27T09:31:29Z",
         "seen_at": "2026-12-27T11:58:36Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31284,7 +31284,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-27T06:36:30Z",
         "seen_at": "2026-12-27T11:58:36Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31305,7 +31305,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-27T02:53:58Z",
         "seen_at": "2026-12-27T06:25:25Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31326,7 +31326,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-26T11:49:45Z",
         "seen_at": "2026-12-26T16:07:30Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "github"
@@ -31347,7 +31347,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-16T13:49:12Z",
         "seen_at": "2026-12-16T16:55:09Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31368,7 +31368,7 @@
         "basis": "metadata_only",
         "published_at": "2026-12-03T12:04:33Z",
         "seen_at": "2026-12-03T13:43:02Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31389,7 +31389,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-25T12:00:14Z",
         "seen_at": "2026-11-25T14:50:42Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31410,7 +31410,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-12T13:09:49Z",
         "seen_at": "2026-11-12T18:31:10Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "youtube"
@@ -31431,7 +31431,7 @@
         "basis": "metadata_only",
         "published_at": "2026-11-11T10:09:08Z",
         "seen_at": "2026-11-11T13:59:56Z",
-        "checked_at": "2026-12-27T22:38:55Z",
+        "checked_at": "2026-12-28T02:18:01Z",
         "tags": [
           "Новый сигнал",
           "youtube"
