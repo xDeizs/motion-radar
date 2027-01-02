@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T23:29:25Z",
+  "generated_at": "2027-01-02T03:39:40Z",
   "mode": "public_metadata_only",
   "schedule_minutes": 30,
   "sources": [
@@ -9,51 +9,52 @@
       "label": "whaleyxbt · изменения кода",
       "platform": "github",
       "enabled": true,
-      "status": "error",
+      "status": "backoff",
       "count": 5,
       "config_signature": "040b1222912c",
       "last_attempt": "2027-01-01T23:29:25Z",
-      "error": "http_403",
       "last_success": "2026-12-27T22:04:49Z",
-      "next_check": "2027-01-02T05:29:25+00:00"
+      "next_check": "2027-01-02T05:29:25+00:00",
+      "error": "http_403"
     },
     {
       "id": "hyperframes",
       "label": "HyperFrames · релизы",
       "platform": "github",
       "enabled": true,
-      "status": "error",
+      "status": "backoff",
       "count": 5,
       "config_signature": "b02bec891cfe",
       "last_attempt": "2027-01-01T23:29:25Z",
-      "error": "origin_paused",
       "last_success": "2027-01-01T20:24:01Z",
-      "next_check": "2027-01-02T05:29:25+00:00"
+      "next_check": "2027-01-02T05:29:25+00:00",
+      "error": "origin_paused"
     },
     {
       "id": "pouya",
       "label": "Pouya Eti · новые видео",
       "platform": "youtube",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "count": 5,
       "config_signature": "63b934b73c2d",
-      "last_attempt": "2027-01-01T23:29:25Z",
+      "last_attempt": "2027-01-02T03:39:40Z",
+      "error": "http_503",
       "last_success": "2027-01-01T23:29:25Z",
-      "next_check": "2027-01-01T23:59:25+00:00"
+      "next_check": "2027-01-02T04:09:40+00:00"
     },
     {
       "id": "louise",
       "label": "Louise de Sadeleer · статьи",
       "platform": "rss",
       "enabled": true,
-      "status": "backoff",
+      "status": "error",
       "count": 1,
       "config_signature": "f1f189758c10",
-      "last_attempt": "2027-01-01T17:59:44Z",
+      "last_attempt": "2027-01-02T03:39:40Z",
+      "error": "http_403",
       "last_success": "2026-12-31T12:01:23Z",
-      "next_check": "2027-01-01T23:59:44+00:00",
-      "error": "http_403"
+      "next_check": "2027-01-02T09:39:40+00:00"
     },
     {
       "id": "x-movez",
@@ -224,7 +225,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": true
     },
     {
       "id": "signal-aa7537f76b1c3d2a4b",
@@ -267,7 +269,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": true
     },
     {
       "id": "signal-cda834a3041d960603",
@@ -288,7 +291,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": true
     },
     {
       "id": "signal-973160f6755fc9e94b",
@@ -309,7 +313,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": true
     },
     {
       "id": "signal-00b4855a47c96707b4",
@@ -330,7 +335,8 @@
         "youtube"
       ],
       "link_status": "ok",
-      "research_state": "needs_review"
+      "research_state": "needs_review",
+      "source_stale": true
     },
     {
       "id": "signal-b85c0be47119652fc1",
